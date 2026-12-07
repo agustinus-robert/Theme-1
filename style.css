@@ -1,4 +1,3 @@
-
 /*
 Theme Name: Company
 Author: Agustinus haryanto robert
@@ -6,3 +5,110 @@ Description: Tema Company menggunakan Bootstrap 5.
 Version: 1.0.0
 Text Domain: company-theme
 */
+
+.btn-primary {
+  --bs-btn-bg: rgb(0, 0, 158);
+  --bs-btn-border-color: rgb(0, 0, 158);
+  --bs-btn-hover-bg: rgb(0, 0, 120);
+  --bs-btn-hover-border-color: rgb(0, 0, 120);
+  --bs-btn-active-bg: rgb(0, 0, 100);
+  --bs-btn-active-border-color: rgb(0, 0, 100);
+}
+
+.bg-primary {
+  background-color: rgb(0, 0, 158) !important;
+}
+
+.badge.bg-primary {
+  color: #fff !important;
+}
+
+.training-filter-card {
+  border-radius: 14px;
+}
+
+.training-filter-card .form-control,
+.training-filter-card .form-select {
+  min-height: 42px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.training-filter-card .input-group-text {
+  border-radius: 8px 0 0 8px;
+}
+
+.training-filter-card .input-group .form-control {
+  border-radius: 0;
+}
+
+.training-filter-card .input-group .btn {
+  border-radius: 0 50px 50px 0;
+}
+
+.training-filter-card .btn {
+  border-radius: 50px;
+}
+
+.training-card-link {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.training-card-link:hover {
+  transform: translateY(-4px);
+}
+
+.training-card-link .card {
+  transition: box-shadow 0.2s ease;
+}
+
+.training-card-link:hover .card {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+.training-card-image {
+  min-height: 155px;
+  object-fit: cover;
+}
+
+.training-pagination .pagination {
+  gap: 7px;
+}
+
+.training-pagination .page-item .page-link {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% !important;
+  border: 1px solid #dee2e6;
+  color: #495057;
+  background: #fff;
+  font-size: 12px;
+  box-shadow: none;
+}
+
+.training-pagination .page-item.active .page-link {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #fff;
+}
+
+.training-pagination .page-item.disabled .page-link {
+  color: #adb5bd;
+  background: #f8f9fa;
+}
+
+.training-pagination .page-item .page-link:hover:not(:disabled) {
+  background-color: #e9ecef;
+  color: var(--bs-primary);
+}
+
+.training-pagination .page-item.active .page-link:hover {
+  background-color: var(--bs-primary);
+  color: #fff;
+}
