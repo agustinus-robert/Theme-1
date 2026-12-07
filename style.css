@@ -49,6 +49,14 @@ Text Domain: company-theme
   box-shadow: none !important;
 }
 
+.text-gray-custom {
+  color: rgb(178, 180, 183) !important;
+}
+
+.banner-gray-custom {
+  background: rgb(247, 250, 248);
+}
+
 .training-filter-card {
   border-radius: 14px;
 }
