@@ -23,6 +23,32 @@ Text Domain: company-theme
   color: #fff !important;
 }
 
+.custom-tabs {
+  border-bottom: none !important;
+  gap: 15px;
+}
+
+.custom-tabs .nav-link {
+  border: none !important;
+  border-bottom: 3px solid transparent !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #6c757d;
+}
+
+.custom-tabs .nav-link.active {
+  color: rgb(0, 0, 158) !important;
+  border-bottom-color: rgb(0, 0, 158) !important;
+}
+
+.custom-tabs .nav-link:hover {
+  color: rgb(0, 0, 158);
+}
+
+.custom-tabs .nav-link:focus {
+  box-shadow: none !important;
+}
+
 .training-filter-card {
   border-radius: 14px;
 }
