@@ -12,11 +12,11 @@ if ($current_url === 'training') {
 
     get_template_part('template-parts/pages/about-us');
 
-} elseif ($current_url === 'kontak') {
+} elseif ($current_url === 'contact') {
 
-    get_template_part('template-parts/pages/kontak');
+    get_template_part('template-parts/pages/contact');
     
-} elseif ($current_url === 'pendaftaran') {
+} elseif ($current_url === 'register') {
     get_template_part('template-parts/pages/register');
 
 } elseif ($current_url === '') {
