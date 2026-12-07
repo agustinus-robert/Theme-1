@@ -19,6 +19,7 @@ add_action('after_setup_theme', 'my_theme_setup');
 function my_theme_assets()
 {
     $theme_uri = get_template_directory_uri();
+    $theme_path = get_template_directory();
 
     wp_enqueue_style(
         'bootstrap',
@@ -28,10 +29,10 @@ function my_theme_assets()
     );
 
     wp_enqueue_style(
-        'my-theme-style',
+        'theme-style',
         get_stylesheet_uri(),
         ['bootstrap'],
-        '1.0.0'
+        filemtime($theme_path . '/style.css')
     );
 
     wp_enqueue_style(
@@ -88,10 +89,10 @@ function my_theme_assets()
     );
 
     wp_enqueue_script(
-        'theme-notification',
-        $theme_uri . '/assets/js/notification.js',
-        ['jquery', 'toastr'],
-        '1.0.0',
+        'company-training',
+        $theme_uri . '/assets/js/training.js',
+        [],
+        filemtime($theme_path . '/assets/js/training.js'),
         true
     );
 }
