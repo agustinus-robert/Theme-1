@@ -53,8 +53,27 @@ Text Domain: company-theme
   color: rgb(178, 180, 183) !important;
 }
 
-.banner-gray-custom {
+.text-black-custom {
+  color: rgb(90, 92, 95) !important;
+}
+
+.banner-gray-custom .tab-gray-custom {
   background: rgb(247, 250, 248);
+}
+
+.accordion-button {
+  background: rgb(247, 250, 248) !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background: rgb(247, 250, 248) !important;
+  color: #212529;
+  box-shadow: none;
+}
+
+.accordion-button:focus {
+  box-shadow: none !important;
+  border-color: transparent;
 }
 
 .training-filter-card {
