@@ -429,7 +429,7 @@ $information_lists = [
 
                 <div class="col-lg-4" id="pendaftaran">
 
-                    <div class="card border-0 shadow-sm rounded-4">
+                    <div class="card border rounded-4 shadow-sm">
                         <div class="card-body p-4">
 
                             <form>
@@ -444,59 +444,47 @@ $information_lists = [
                                     [
                                         'label' => 'Nama Perusahaan',
                                         'type' => 'text',
-                                        'placeholder' => 'Isikan nama perusahaan Anda',
+                                        'placeholder' => 'Masukkan nama perusahaan',
                                     ],
                                     [
                                         'label' => 'Email',
                                         'type' => 'email',
-                                        'placeholder' => 'Isikan email Anda',
+                                        'placeholder' => 'Masukkan email Anda',
                                     ],
                                     [
-                                        'label' => 'No. Telepon',
+                                        'label' => 'No Hp',
                                         'type' => 'text',
-                                        'placeholder' => 'Isikan nomor telepon Anda',
+                                        'placeholder' => 'Masukkan nomor hp Anda',
                                     ],
                                     [
-                                        'label' => 'Jumlah Peserta',
-                                        'type' => 'number',
-                                        'placeholder' => 'Jumlah peserta',
+                                        'label' => 'Judul Pelatihan',
+                                        'type' => 'text',
+                                        'placeholder' => 'Masukkan judul pelatihan',
+                                    ],
+                                     [
+                                        'label' => 'Pesan',
+                                        'type' => 'text',
+                                        'placeholder' => 'Tulis pesan Anda',
                                     ],
                                 ];
                                 ?>
 
                                 <?php foreach ($form_fields as $field) : ?>
-
                                     <div class="mb-3">
-
                                         <label class="form-label fw-semibold">
                                             <?php echo esc_html($field['label']); ?>
+                                            <span class="text-danger">*</span>
                                         </label>
 
                                         <input
                                             type="<?php echo esc_attr($field['type']); ?>"
-                                            class="form-control"
+                                            class="form-control rounded-4"
                                             placeholder="<?php echo esc_attr($field['placeholder']); ?>"
                                         >
-
                                     </div>
-
                                 <?php endforeach; ?>
 
-                                <div class="mb-4">
-
-                                    <label class="form-label fw-semibold">
-                                        Pesan
-                                    </label>
-
-                                    <textarea
-                                        class="form-control"
-                                        rows="4"
-                                        placeholder="Tuliskan pesan Anda"
-                                    ></textarea>
-
-                                </div>
-
-                                <button type="submit" class="btn btn-primary w-100 py-3 fw-semibold rounded-3">
+                                <button type="submit" class="btn btn-primary w-100 py-3 fw-semibold rounded-pill">
                                     Kirim Pendaftaran
                                     <i class="fa-solid fa-paper-plane ms-2"></i>
                                 </button>
