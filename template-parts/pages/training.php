@@ -74,7 +74,7 @@ $sections = [
 
 <div class="w-100">
 
-    <div class="container card border-0 shadow-sm training-filter-card mb-5">
+    <div class="container card border-0 shadow-sm training-filter-card mb-5" style="margin-bottom: 4rem !important;">
         <div class="card-body p-3 p-md-4">
 
             <div class="mb-4">
@@ -147,7 +147,7 @@ $sections = [
     <?php foreach ($sections as $section) : ?>
 
         <section
-            class="training-section <?php echo $section['id'] === 'non-sertifikasi' ? 'bg-secondary rounded-3 p-3 p-md-4 mb-0' : 'mb-5'; ?>"
+            class="training-section <?php echo $section['id'] === 'non-sertifikasi' ? 'training-banner-non-certification rounded-3 p-3 p-md-4 mb-0' : 'mb-5'; ?>"
             style="<?php echo $section['id'] === 'non-sertifikasi' ? 'padding-bottom: 80px !important;' : ''; ?>"
             data-section="<?php echo esc_attr($section['id']); ?>"
         >
@@ -155,9 +155,9 @@ $sections = [
             <div class="container">
 
                 <div class="mb-4">
-                    <h4 class="fw-bold mb-1 <?php echo $section['id'] === 'non-sertifikasi' ? 'text-white' : ''; ?>">
+                    <h2 class="mb-1 <?php echo $section['id'] === 'non-sertifikasi' ? 'text-black' : ''; ?>">
                         <?php echo esc_html($section['title']); ?>
-                    </h4>
+                    </h2>
                 </div>
 
                 <div class="row g-4 training-list">
