@@ -99,7 +99,7 @@ $information_lists = [
             </div>
 
             <div class="col-lg-4">
-                <div class="bg-white rounded-4 shadow p-3 text-center">
+                <div class="bg-white text-center">
 
                     <?php
                     $banner_id = get_theme_mod('company_banner_image');
