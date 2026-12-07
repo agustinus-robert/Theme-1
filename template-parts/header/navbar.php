@@ -1,33 +1,113 @@
+<?php 
+$current_url = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
 
-<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
-    <div class="container">
+if ($current_url === 'training') : ?>
+    <div class="position-relative text-white"
+        style="
+            background-image: url('<?php echo esc_url(get_template_directory_uri() . '/assets/images/training.jpg'); ?>');
+            background-size: cover;
+            background-position: center 30%;
+            min-height: 500px;
+        ">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
 
-        <a class="navbar-brand fw-bold" href="<?php echo esc_url(home_url('/')); ?>">
-            <?php bloginfo('name'); ?>
-        </a>
+        <div class="position-relative">
 
-        <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#mainNavbar"
-            aria-controls="mainNavbar"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-        >
-            <span class="navbar-toggler-icon"></span>
-        </button>
+            <nav class="navbar navbar-expand-lg navbar-dark">
+                <div class="container-fluid px-3 px-md-4 px-xl-5">
 
-        <div class="collapse navbar-collapse" id="mainNavbar">
-            <?php
-            wp_nav_menu([
-                'theme_location' => 'primary',
-                'container' => false,
-                'menu_class' => 'navbar-nav ms-auto mb-2 mb-lg-0',
-                'fallback_cb' => false,
-            ]);
-            ?>
+                    <a class="navbar-brand fw-bold" href="<?php echo esc_url(home_url('/')); ?>">
+                        <?php bloginfo('name'); ?>
+                    </a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="mainNavbar">
+
+                        <ul class="navbar-nav mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="<?php echo esc_url(home_url('/')); ?>">Beranda</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="<?php echo esc_url(home_url('/about-us')); ?>">Tentang Kami</a>
+                            </li>
+                             <li class="nav-item">
+                                <a class="nav-link active" href="<?php echo esc_url(home_url('/training')); ?>">Pelatihan</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="<?php echo esc_url(home_url('/contact')); ?>">Kontak</a>
+                            </li>
+                        </ul>
+
+                        <div class="d-flex align-items-center gap-3 ms-lg-auto mt-3 mt-lg-0">
+                            <a href="#" class="text-white fs-5">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </a>
+                            <a href="<?php echo esc_url(home_url('/kontak')); ?>"
+                                class="btn btn-primary rounded-pill px-4">
+                                Hubungi Kami
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container-fluid px-3 px-md-4 px-xl-5 py-5">
+            <div class="py-2 border-start border-primary border-2 ps-3">
+                <h2 class="fs-3 fw-bold mb-2">Tentang Kami</h2>
+                <p class="fs-6 mb-0">Mengenal lebih dekat perusahaan dan layanan kami.</p>
+            </div>
         </div>
-
+        </div>
     </div>
-</nav>
+
+<?php else : ?>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+        <div class="container-fluid px-3 px-md-4 px-xl-5">
+
+            <a class="navbar-brand fw-bold" href="<?php echo esc_url(home_url('/')); ?>">
+                <?php bloginfo('name'); ?>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="<?php echo esc_url(home_url('/')); ?>">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="<?php echo esc_url(home_url('/about-us')); ?>">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="<?php echo esc_url(home_url('/training')); ?>">Pelatihan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="<?php echo esc_url(home_url('/contact')); ?>">Kontak</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-3 ms-lg-auto mt-3 mt-lg-0">
+                    <a href="#" class="text-dark fs-5">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+                    <a href="<?php echo esc_url(home_url('/kontak')); ?>"
+                        class="btn btn-primary rounded-pill px-4">
+                        Hubungi Kami
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+<?php endif; ?>
