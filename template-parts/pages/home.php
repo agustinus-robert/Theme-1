@@ -591,57 +591,11 @@
                             Promo
                         </span>
 
-                        <img src="..." class="img-fluid rounded-start" alt="...">
-                    </div>
-
-                    <div class="col-md-9">
-                        <div class="card-body">
-                            <h5 class="card-title">Card title</h5>
-                            <p class="card-text">
-                                This is a wider card with supporting text below as a natural lead-in to additional content.
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-        <div class="col-3">
-            <div class="card mb-3">
-                <div class="row g-0">
-
-                    <div class="col-md-3 position-relative">
-                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">
-                            Promo
-                        </span>
-
-                        <img src="..." class="img-fluid rounded-start" alt="...">
-                    </div>
-
-                    <div class="col-md-9">
-                        <div class="card-body">
-                            <h5 class="card-title">Card title</h5>
-                            <p class="card-text">
-                                This is a wider card with supporting text below as a natural lead-in to additional content.
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-        <div class="col-3">
-            <div class="card mb-3">
-                <div class="row g-0">
-
-                    <div class="col-md-3 position-relative">
-                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">
-                            Promo
-                        </span>
-
-                        <img src="..." class="img-fluid rounded-start" alt="...">
+                        <img
+                            src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/card.jpg'); ?>"
+                            alt="Card Homepage"
+                            class="w-100 h-100 object-fit-cover rounded-start"
+                        >
                     </div>
 
                     <div class="col-md-9">
