@@ -418,6 +418,89 @@ $information_lists = [
 
                                     </div>
 
+                                    <div class="mb-5">
+                                        <h2 class="text-primary-emphasis mb-5">
+                                            Pelatihan yang Mungkin Anda Butuhkan
+                                        </h2>
+
+                                        <div class="row">
+                                        <?php 
+                                        if (!empty($recommendations)) : ?>
+
+                                            <?php foreach ($recommendations as $item) : ?>
+
+                                                <?php
+                                                $image = !empty($item['image']) ? $item['image'] : 'card.jpg';
+                                                $image_url = $theme_uri . '/assets/images/' . $image;
+                                                $slug = $item['slug'] ?? '';
+                                                ?>
+
+                                                <div class="col-md-6 col-lg-4">
+
+                                                    <a
+                                                        href="<?php echo esc_url(home_url('/pendaftaran/' . $slug . '/')); ?>"
+                                                        class="text-decoration-none text-dark d-block h-100"
+                                                    >
+
+                                                        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+
+                                                            <div class="row g-0 h-100">
+
+                                                                <div class="col-5 position-relative">
+
+                                                                    <?php if (!empty($item['promo'])) : ?>
+                                                                        <span class="badge bg-primary position-absolute top-0 start-0 m-2">
+                                                                            Promo
+                                                                        </span>
+                                                                    <?php endif; ?>
+
+                                                                    <img
+                                                                        src="<?php echo esc_url($image_url); ?>"
+                                                                        alt="<?php echo esc_attr($item['title'] ?? 'Pelatihan'); ?>"
+                                                                        class="w-100 h-100 object-fit-cover"
+                                                                        style="min-height: 150px;"
+                                                                    >
+
+                                                                </div>
+
+                                                                <div class="col-7">
+
+                                                                    <div class="card-body">
+
+                                                                        <h5 class="card-title">
+                                                                            <?php echo esc_html($item['title'] ?? ''); ?>
+                                                                        </h5>
+
+                                                                        <p class="card-text text-secondary small">
+                                                                            <?php echo esc_html($item['description'] ?? ''); ?>
+                                                                        </p>
+
+                                                                    </div>
+
+                                                                </div>
+
+                                                            </div>
+
+                                                        </div>
+
+                                                    </a>
+
+                                                </div>
+
+                                            <?php endforeach; ?>
+
+                                        <?php else : ?>
+
+                                            <div class="col-12">
+                                                <p class="text-secondary">
+                                                    Belum ada data pelatihan.
+                                                </p>
+                                            </div>
+
+                                        <?php endif; ?>
+                                        </div>
+                                    </div>
+
                                 </div>
 
                             </div>
@@ -500,100 +583,5 @@ $information_lists = [
 
         </div>
     </section>
-
-   
-    
-    <section class="text-white py-5">
-        <div class="row g-3">
-            <div class="col-12">
-                <h1 class="display-4 fw-bold text-primary-emphasis mb-4">
-                    Pelatihan yang Mungkin Anda Butuhkan
-                </h1>
-            </div>
-
-            <?php 
-            if (!empty($recommendations)) : ?>
-
-                <?php foreach ($recommendations as $item) : ?>
-
-                    <?php
-                    $image = !empty($item['image']) ? $item['image'] : 'card.jpg';
-                    $image_url = $theme_uri . '/assets/images/' . $image;
-                    $slug = $item['slug'] ?? '';
-                    ?>
-
-                    <div class="col-md-6 col-lg-4">
-
-                        <a
-                            href="<?php echo esc_url(home_url('/pendaftaran/' . $slug . '/')); ?>"
-                            class="text-decoration-none text-dark d-block h-100"
-                        >
-
-                            <div class="card h-100 border-0 shadow-sm overflow-hidden">
-
-                                <div class="row g-0 h-100">
-
-                                    <div class="col-5 position-relative">
-
-                                        <?php if (!empty($item['promo'])) : ?>
-                                            <span class="badge bg-primary position-absolute top-0 start-0 m-2">
-                                                Promo
-                                            </span>
-                                        <?php endif; ?>
-
-                                        <img
-                                            src="<?php echo esc_url($image_url); ?>"
-                                            alt="<?php echo esc_attr($item['title'] ?? 'Pelatihan'); ?>"
-                                            class="w-100 h-100 object-fit-cover"
-                                            style="min-height: 150px;"
-                                        >
-
-                                    </div>
-
-                                    <div class="col-7">
-
-                                        <div class="card-body">
-
-                                            <h5 class="card-title">
-                                                <?php echo esc_html($item['title'] ?? ''); ?>
-                                            </h5>
-
-                                            <p class="card-text text-secondary small">
-                                                <?php echo esc_html($item['description'] ?? ''); ?>
-                                            </p>
-
-                                            <?php if (!empty($item['method'])) : ?>
-                                                <span class="badge bg-primary">
-                                                    <?php echo esc_html($item['method']); ?>
-                                                </span>
-                                            <?php endif; ?>
-
-                                        </div>
-
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                        </a>
-
-                    </div>
-
-                <?php endforeach; ?>
-
-            <?php else : ?>
-
-                <div class="col-12">
-                    <p class="text-secondary">
-                        Belum ada data pelatihan.
-                    </p>
-                </div>
-
-            <?php endif; ?>
-        </div>
-    </section>
-
-
-
 </div>
+

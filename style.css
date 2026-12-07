@@ -57,7 +57,8 @@ Text Domain: company-theme
   color: rgb(90, 92, 95) !important;
 }
 
-.banner-gray-custom .tab-gray-custom {
+.banner-gray-custom,
+.tab-gray-custom {
   background: rgb(247, 250, 248);
 }
 
