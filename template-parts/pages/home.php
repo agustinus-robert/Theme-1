@@ -18,48 +18,51 @@ $recommendations = array_slice(array_reverse($trainings), 0, 3);
 
 $modules = [
     [
-        'title' => 'Dasar Keselamatan dan Kesehatan Kerja',
-        'description' => 'Pengenalan prinsip keselamatan kerja.',
+        'title' => 'Kelompok Dasar',
+        'description' => 'Peraturan Perundang-Undangan K3 dalam Pekerjaan Pada Ketinggian (2JP).',
         'items' => [],
     ],
     [
-        'title' => 'Kompetensi Dasar',
+        'title' => 'Kelompok Dasar',
         'description' => '',
         'items' => [
-            'Identifikasi potensi bahaya.',
-            'Prosedur keselamatan kerja.',
-            'Penggunaan alat pelindung diri.',
-            'Penggunaan peralatan kerja.',
-            'Pencegahan kecelakaan kerja.',
-            'Penanganan kondisi darurat.',
+            'Karakteristik Lantai Kerja Tetap dari Lantai Kerja Sementara (1JP).',
+            'Alat Pencegah dan Penahan Jatuh Kolektif serta Alat Pembatas Gerak (1JP)',
+            'Prinsip Penerapan Faktor Jatuh (IJP)',
+            'Teori dan Praktek Bergerak Horizontal atau Vertikal Menggunakan Stuktur Bangunan (4JP)',
+            'Teori dan Praktek Teknik Bekerja Aman pada Struktur Bangunan dan Bekerja dengan Posisi Miring dan Stuktur Miring (1JP)',
+            'Teori dan Praktek Teknik Menaikkan dan Menurunkan Barang dengan Sistem Katrol (1JP)',
         ],
     ],
     [
-        'title' => 'Keselamatan Kerja pada Ketinggian',
-        'description' => 'Pemahaman mengenai prosedur kerja pada ketinggian.',
+        'title' => 'Kelompok Penunjang',
+        'description' => 'Teori dan Praktek Upaya Penyelamatan dalam Keadaan Darurat (2JP)',
         'items' => [],
     ],
 ];
 
 $requirements = [
-    'Identifikasi potensi bahaya.',
-    'Prosedur keselamatan kerja.',
-    'Penggunaan alat pelindung diri.',
-    'Penggunaan peralatan kerja.',
+    'Berpendidikan sekurang-kurangnya berpendidikan SD',
+    'Berbadan sehat',
+    'Berkelakuan Baik',
+    'Bekerja penuh di instansi yang berskangkutan',
 ];
 
 $facilities = [
-    'Modul pelatihan.',
-    'Instruktur berpengalaman.',
-    'Sertifikat pelatihan.',
-    'Fasilitas praktik.',
+    'Training Kit',
+    'Handout',
+    'Sertifikat',
+    '1x Makan Siang & 2x Coffee Break',
+    'Souvenir',
 ];
 
 $training_methods = [
-    'Penyampaian materi teori.',
-    'Praktik langsung.',
-    'Diskusi dan tanya jawab.',
-    'Evaluasi kompetensi.',
+    'Pre Test',
+    'Presentation',
+    'Discussion',
+    'Case Study',
+    'Post Test',
+    'Evaluation',
 ];
 
 $information_lists = [
@@ -182,12 +185,12 @@ $information_lists = [
                         <li class="nav-item" role="presentation">
                             <button
                                 class="nav-link fw-semibold px-4 py-3"
-                                id="profile-tab"
+                                id="#pelatihan-tab"
                                 data-bs-toggle="tab"
-                                data-bs-target="#profile"
+                                data-bs-target="#pelatihan"
                                 type="button"
                                 role="tab"
-                                aria-controls="profile"
+                                aria-controls="pelatihan"
                                 aria-selected="false"
                             >
                                 Kurikulum
@@ -197,12 +200,12 @@ $information_lists = [
                         <li class="nav-item" role="presentation">
                             <button
                                 class="nav-link fw-semibold px-4 py-3"
-                                id="contact-tab"
+                                id="#pelatihan-tab"
                                 data-bs-toggle="tab"
-                                data-bs-target="#contact"
+                                data-bs-target="#pelatihan"
                                 type="button"
                                 role="tab"
-                                aria-controls="contact"
+                                aria-controls="pelatihan"
                                 aria-selected="false"
                             >
                                 Persyaratan
@@ -212,12 +215,12 @@ $information_lists = [
                         <li class="nav-item" role="presentation">
                             <button
                                 class="nav-link fw-semibold px-4 py-3"
-                                id="contact-tab"
+                                id="#pelatihan-tab"
                                 data-bs-toggle="tab"
-                                data-bs-target="#contact"
+                                data-bs-target="#pelatihan"
                                 type="button"
                                 role="tab"
-                                aria-controls="contact"
+                                aria-controls="pelatihan"
                                 aria-selected="false"
                             >
                                 Fasilitas
@@ -227,12 +230,12 @@ $information_lists = [
                         <li class="nav-item" role="presentation">
                             <button
                                 class="nav-link fw-semibold px-4 py-3"
-                                id="contact-tab"
+                                id="#pelatihan-tab"
                                 data-bs-toggle="tab"
-                                data-bs-target="#contact"
+                                data-bs-target="#pelatihan"
                                 type="button"
                                 role="tab"
-                                aria-controls="contact"
+                                aria-controls="pelatihan"
                                 aria-selected="false"
                             >
                                 Training Method
@@ -242,12 +245,12 @@ $information_lists = [
                          <li class="nav-item" role="presentation">
                             <button
                                 class="nav-link fw-semibold px-4 py-3"
-                                id="contact-tab"
+                                id="#pelatihan-tab"
                                 data-bs-toggle="tab"
-                                data-bs-target="#contact"
+                                data-bs-target="#pelatihan"
                                 type="button"
                                 role="tab"
-                                aria-controls="contact"
+                                aria-controls="pelatihan"
                                 aria-selected="false"
                             >
                                 Jadwal
@@ -274,12 +277,17 @@ $information_lists = [
                                 </h4>
 
                                 <p class="text-secondary lh-lg">
-                                    Program Pembinaan dan Sertifikasi Tenaga Kerja
-                                    Bangunan Tinggi (TKBT) Tingkat 2 merupakan
-                                    program pelatihan yang bertujuan meningkatkan
-                                    pengetahuan, keterampilan, serta kesadaran
-                                    tenaga kerja dalam melaksanakan pekerjaan
-                                    pada ketinggian.
+                                    Terjatuh dari ketinggian adalah salah satu penyebab kematian paling umum di lokasi kontruksi,
+                                    tetapi dalam setiap jenis usaha, bekerja di ketinggian adalah kegiatan beresiko tinggi. Bekerja dari tangga, perancah
+                                    dan platform adalah contoh yang jelas, tetapi ada banyak kegiatan yang lebih dimana orang dituntut untuk bekerja di ketinggain.
+                                    Contohnya termasuk bekerja pada atap dan di atas tangki, lubang dan struktur. Bahkan mengubah lampu
+                                    langit-langit di kantor melibatkan bekerja di ketinggian. Pelatihan kesadaran "Bekerja di ketinggian" dirancang
+                                    untuk menyediakan personil dengan kemampuan untuk mengenali potensi cedera serius saat bekerja di ketinggian dan menentukan
+                                    metode yang aman yang tersedia untuk meminimalkan resiko. Mengurangi kecelakaan di tempat kerja adalah praktik 
+                                    manejemen yang baik. Bukan hanya tidak membuat tenaga kerja Anda bahagia, tetapi Anda akan menghemat uang
+                                    melalui meningkatkan output dan mengurangi resiko denda dan klaim kompensasi. Aktivitas kerja banyak 
+                                    yang melibatkan bekerja di ketinggian. Pelatihan ini dirancang untuk membekali pekerja dengan pengaturan dan 
+                                    keterampilan untuk bekerja dengan aman dalam setiap situasi ketinggian.
                                 </p>
 
                                 <p class="text-secondary lh-lg">
@@ -293,15 +301,15 @@ $information_lists = [
 
                             <div class="mb-4">
 
-                                <h4 class="text-primary-emphasis mb-3">
+                                <h1 class="text-primary-emphasis mb-3">
                                     Modul yang Dipelajari
-                                </h4>
+                                </h1>
 
                                 <div class="accordion" id="accordionExample">
 
                                     <?php foreach ($modules as $index => $module) : ?>
 
-                                        <div class="accordion-item border rounded-3 mb-3 overflow-hidden">
+                                        <div class="accordion-item border rounded-2 mb-3 overflow-hidden">
 
                                             <h2 class="accordion-header" id="heading<?php echo $index; ?>">
                                                 <button
@@ -327,7 +335,7 @@ $information_lists = [
 
                                                     <?php if ($module['description']) : ?>
                                                         <p>
-                                                            <i class="fa-solid fa-shield-halved text-primary me-3"></i>
+                                                            <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
                                                             <?php echo esc_html($module['description']); ?>
                                                         </p>
                                                     <?php endif; ?>
@@ -337,7 +345,7 @@ $information_lists = [
 
                                                             <?php foreach ($module['items'] as $item) : ?>
                                                                 <li class="list-group-item">
-                                                                    <i class="fa-solid fa-shield-halved text-primary me-3"></i>
+                                                                    <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
                                                                     <?php echo esc_html($item); ?>
                                                                 </li>
                                                             <?php endforeach; ?>
@@ -352,93 +360,60 @@ $information_lists = [
                                         </div>
 
                                     <?php endforeach; ?>
+                                </div>
 
-                                    <div class="accordion-item border rounded-3 mb-3 overflow-hidden">
 
-                                        <h2 class="accordion-header" id="headingAdditional">
-                                            <button
-                                                class="accordion-button collapsed fw-semibold"
-                                                type="button"
-                                                data-bs-toggle="collapse"
-                                                data-bs-target="#collapseAdditional"
-                                                aria-expanded="false"
-                                                aria-controls="collapseAdditional"
-                                            >
-                                                Informasi Tambahan Pelatihan
-                                            </button>
-                                        </h2>
+                                <div class="mt-5 mb-5">
 
-                                        <div
-                                            id="collapseAdditional"
-                                            class="accordion-collapse collapse"
-                                            aria-labelledby="headingAdditional"
-                                            data-bs-parent="#accordionExample"
-                                        >
+                                    <?php foreach ($information_lists as $title => $items) : ?>
 
-                                            <div class="accordion-body">
+                                        <div class="mb-5">
 
-                                                <?php foreach ($information_lists as $title => $items) : ?>
+                                            <h1 class="text-primary-emphasis mb-4">
+                                                <?php echo esc_html($title); ?>
+                                            </h1>
 
-                                                    <div class="mb-5">
+                                            <ul class="list-group list-group-flush">
 
-                                                        <h4 class="text-primary-emphasis mb-2 ms-3">
-                                                            <?php echo esc_html($title); ?>
-                                                        </h4>
-
-                                                        <ul class="list-group list-group-flush">
-
-                                                            <?php foreach ($items as $item) : ?>
-                                                                <li class="list-group-item">
-                                                                    <i class="fa-solid fa-shield-halved text-primary me-3"></i>
-                                                                    <?php echo esc_html($item); ?>
-                                                                </li>
-                                                            <?php endforeach; ?>
-
-                                                        </ul>
-
-                                                    </div>
-
+                                                <?php foreach ($items as $item) : ?>
+                                                    <li class="list-group-item">
+                                                        <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
+                                                        <?php echo esc_html($item); ?>
+                                                    </li>
                                                 <?php endforeach; ?>
 
-                                                <div class="mb-5">
+                                            </ul>
 
-                                                    <h4 class="text-primary-emphasis mb-2 ms-3">
-                                                        Jadwal Pelatihan Tersedia
-                                                    </h4>
+                                        </div>
 
-                                                    <div class="table-responsive">
-                                                        <table class="table">
-                                                            <thead class="table-dark">
-                                                                <tr>
-                                                                    <th>Jadwal</th>
-                                                                    <th>Metode</th>
-                                                                    <th>Status</th>
-                                                                </tr>
-                                                            </thead>
+                                    <?php endforeach; ?>
 
-                                                            <tbody>
-                                                                <tr>
-                                                                    <td>20 Januari 2027</td>
-                                                                    <td>Offline</td>
-                                                                    <td>
-                                                                        <span class="badge bg-success">Tersedia</span>
-                                                                    </td>
-                                                                </tr>
-                                                                <tr>
-                                                                    <td>25 Januari 2027</td>
-                                                                    <td>Online</td>
-                                                                    <td>
-                                                                        <span class="badge bg-success">Tersedia</span>
-                                                                    </td>
-                                                                </tr>
-                                                            </tbody>
-                                                        </table>
-                                                    </div>
+                                    <div class="mb-5">
 
-                                                </div>
+                                        <h2 class="text-primary-emphasis mb-5">
+                                            Jadwal Pelatihan Tersedia
+                                        </h2>
 
-                                            </div>
+                                        <div class="table-responsive rounded-3 overflow-hidden">
+                                            <table class="table">
+                                                <thead class="table-dark">
+                                                    <tr>
+                                                        <th class="py-3 px-3">Tanggal</th>
+                                                        <th class="py-3 px-3">Tempat</th>
+                                                        <th class="py-3 px-3">Kota</th>
+                                                    </tr>
+                                                </thead>
 
+                                                <tbody>
+                                                    <tr>
+                                                        <td>12 - 16 Agustus 2026</td>
+                                                        <td>-</td>
+                                                        <td>
+                                                            Yogyakarta
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
                                         </div>
 
                                     </div>
@@ -448,115 +423,6 @@ $information_lists = [
                             </div>
 
                         </div>
-
-                        <div
-                            class="tab-pane fade"
-                            id="profile"
-                            role="tabpanel"
-                            aria-labelledby="profile-tab"
-                            tabindex="0"
-                        >
-
-                            <h4 class="fw-bold text-primary-emphasis mb-3">
-                                Tentang Perusahaan
-                            </h4>
-
-                            <p class="text-secondary lh-lg">
-                                Kami menyediakan layanan pelatihan dan
-                                pengembangan kompetensi tenaga kerja untuk
-                                mendukung peningkatan kualitas sumber daya
-                                manusia di dunia industri.
-                            </p>
-
-                            <div class="row g-3 mt-3">
-
-                                <?php
-                                $company_profiles = [
-                                    [
-                                        'icon' => 'fa-bullseye',
-                                        'title' => 'Visi',
-                                        'description' => 'Menjadi mitra terpercaya dalam pengembangan kompetensi tenaga kerja.',
-                                    ],
-                                    [
-                                        'icon' => 'fa-flag',
-                                        'title' => 'Misi',
-                                        'description' => 'Mendukung peningkatan keterampilan, pengetahuan, dan keselamatan kerja.',
-                                    ],
-                                ];
-                                ?>
-
-                                <?php foreach ($company_profiles as $profile) : ?>
-
-                                    <div class="col-md-6">
-                                        <div class="bg-body-tertiary rounded-3 p-4 h-100">
-
-                                            <i class="fa-solid <?php echo esc_attr($profile['icon']); ?> fa-2x text-primary mb-3"></i>
-
-                                            <h5 class="fw-bold">
-                                                <?php echo esc_html($profile['title']); ?>
-                                            </h5>
-
-                                            <p class="text-secondary mb-0">
-                                                <?php echo esc_html($profile['description']); ?>
-                                            </p>
-
-                                        </div>
-                                    </div>
-
-                                <?php endforeach; ?>
-
-                            </div>
-
-                        </div>
-
-                        <div
-                            class="tab-pane fade"
-                            id="contact"
-                            role="tabpanel"
-                            aria-labelledby="contact-tab"
-                            tabindex="0"
-                        >
-
-                            <h4 class="fw-bold text-primary-emphasis mb-3">
-                                Hubungi Kami
-                            </h4>
-
-                            <p class="text-secondary lh-lg">
-                                Silakan hubungi tim kami untuk mendapatkan
-                                informasi lebih lanjut mengenai program
-                                pelatihan, jadwal, dan proses pendaftaran.
-                            </p>
-
-                            <div class="list-group list-group-flush mt-4">
-
-                                <?php
-                                $contacts = [
-                                    [
-                                        'icon' => 'fa-envelope',
-                                        'title' => 'Email Perusahaan',
-                                    ],
-                                    [
-                                        'icon' => 'fa-phone',
-                                        'title' => 'Nomor Telepon',
-                                    ],
-                                    [
-                                        'icon' => 'fa-location-dot',
-                                        'title' => 'Alamat Perusahaan',
-                                    ],
-                                ];
-                                ?>
-
-                                <?php foreach ($contacts as $contact) : ?>
-                                    <div class="list-group-item py-3">
-                                        <i class="fa-solid <?php echo esc_attr($contact['icon']); ?> text-primary me-3"></i>
-                                        <?php echo esc_html($contact['title']); ?>
-                                    </div>
-                                <?php endforeach; ?>
-
-                            </div>
-
-                        </div>
-
                     </div>
 
                 </div>
