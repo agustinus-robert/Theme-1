@@ -1,54 +1,83 @@
 
 <?php get_header(); ?>
 
-<main class="container py-5">
+<?php
+$current_url = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
 
-    <div class="row g-4">
+if ($current_url === 'training') {
 
-        <?php if (have_posts()) : ?>
+    get_template_part('template-parts/pages/training');
 
-            <?php while (have_posts()) : the_post(); ?>
+} elseif ($current_url === 'tentang-kami') {
 
-                <div class="col-md-6 col-lg-4">
-                    <article <?php post_class('card h-100'); ?>>
+    get_template_part('template-parts/pages/tentang-kami');
 
-                        <?php if (has_post_thumbnail()) : ?>
-                            <?php the_post_thumbnail('medium', [
-                                'class' => 'card-img-top'
-                            ]); ?>
-                        <?php endif; ?>
+} elseif ($current_url === 'kontak') {
 
-                        <div class="card-body">
-                            <h5 class="card-title">
-                                <a href="<?php the_permalink(); ?>" class="text-decoration-none">
-                                    <?php the_title(); ?>
-                                </a>
-                            </h5>
+    get_template_part('template-parts/pages/kontak');
+    
+} elseif ($current_url === 'pendaftaran') {
+    get_template_part('template-parts/pages/register');
 
-                            <p class="card-text">
-                                <?php the_excerpt(); ?>
-                            </p>
-                        </div>
+} elseif ($current_url === '') {
 
-                    </article>
+    get_template_part('template-parts/pages/home');
+
+} else {
+?>
+
+    <main class="container py-5">
+
+        <div class="row g-4">
+
+            <?php if (have_posts()) : ?>
+
+                <?php while (have_posts()) : the_post(); ?>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article <?php post_class('card h-100'); ?>>
+
+                            <?php if (has_post_thumbnail()) : ?>
+                                <?php the_post_thumbnail('medium', [
+                                    'class' => 'card-img-top'
+                                ]); ?>
+                            <?php endif; ?>
+
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <a href="<?php the_permalink(); ?>" class="text-decoration-none">
+                                        <?php the_title(); ?>
+                                    </a>
+                                </h5>
+
+                                <p class="card-text">
+                                    <?php the_excerpt(); ?>
+                                </p>
+                            </div>
+
+                        </article>
+                    </div>
+
+                <?php endwhile; ?>
+
+                <div class="col-12">
+                    <?php the_posts_pagination(); ?>
                 </div>
 
-            <?php endwhile; ?>
+            <?php else : ?>
 
-            <div class="col-12">
-                <?php the_posts_pagination(); ?>
-            </div>
+                <div class="col-12">
+                    <p>Belum ada konten.</p>
+                </div>
 
-        <?php else : ?>
+            <?php endif; ?>
 
-            <div class="col-12">
-                <p>Belum ada konten.</p>
-            </div>
+        </div>
 
-        <?php endif; ?>
+    </main>
 
-    </div>
-
-</main>
+<?php
+}
+?>
 
 <?php get_footer(); ?>
