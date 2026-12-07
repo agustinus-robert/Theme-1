@@ -8,9 +8,9 @@ if ($current_url === 'training') {
 
     get_template_part('template-parts/pages/training');
 
-} elseif ($current_url === 'tentang-kami') {
+} elseif ($current_url === 'about-us') {
 
-    get_template_part('template-parts/pages/tentang-kami');
+    get_template_part('template-parts/pages/about-us');
 
 } elseif ($current_url === 'kontak') {
 
