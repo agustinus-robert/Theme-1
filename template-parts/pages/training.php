@@ -74,7 +74,7 @@ $sections = [
 
 <div class="w-100">
 
-    <div class="container card border-0 shadow-sm training-filter-card mb-5" style="margin-bottom: 4rem !important;">
+    <div class="container card border-0 shadow-sm training-filter-card mb-5">
         <div class="card-body p-3 p-md-4">
 
             <div class="mb-4">
