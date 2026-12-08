@@ -125,6 +125,7 @@ $sections = [
                                 </option>
 
                             <?php endforeach; ?>
+
                         </select>
 
                     </div>
@@ -172,6 +173,9 @@ $sections = [
                         $type = $item['type'] ?? '';
                         $method = $item['method'] ?? '';
                         $status = $item['status'] ?? '';
+
+                        $training_slug = $item['slug'] ?? '';
+                        $training_url = home_url('/registration/' . $training_slug . '/');
                         ?>
 
                         <div
@@ -185,7 +189,7 @@ $sections = [
                         >
 
                             <a
-                                href="<?php echo esc_url(home_url('/pendaftaran/')); ?>"
+                                href="<?php echo esc_url($training_url); ?>"
                                 class="text-decoration-none text-dark d-block h-100 training-card-link"
                             >
 
