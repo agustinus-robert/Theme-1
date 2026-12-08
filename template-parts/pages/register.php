@@ -135,7 +135,7 @@ if (!$training) :
                     </div>
 
                     <div class="progress" style="height: 8px;">
-                        <div class="progress-bar" id="registrationProgress" role="progressbar" style="width: 33.33%;" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100"></div>
+                        <div class="progress-bar bg-success" id="registrationProgress" role="progressbar" style="width: 33.33%;" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100"></div>
                     </div>
 
                     <div class="d-flex justify-content-between mt-2">
