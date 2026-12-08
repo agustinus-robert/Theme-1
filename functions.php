@@ -95,6 +95,14 @@ function my_theme_assets()
         filemtime($theme_path . '/assets/js/training.js'),
         true
     );
+
+    wp_enqueue_script(
+        'company-registration',
+        $theme_uri . '/assets/js/registration.js',
+        [],
+        '1.0.0',
+        true
+    );
 }
 
 add_action('wp_enqueue_scripts', 'my_theme_assets');
