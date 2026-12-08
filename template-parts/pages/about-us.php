@@ -49,7 +49,6 @@ $slides = [
         </div>
 
         <div class="carousel-inner">
-
             <?php foreach ($slides as $index => $slide) : ?>
                 <div class="carousel-item <?php echo $index === 0 ? 'active' : ''; ?>">
                     <div class="position-relative">
@@ -62,7 +61,7 @@ $slides = [
                         >
 
                         <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center"
-                             style="background: linear-gradient(90deg, rgba(0,0,0,.8), rgba(0,0,0,.2));">
+                            style="background: linear-gradient(90deg, rgba(0,0,0,.8), rgba(0,0,0,.2));">
 
                             <div class="container">
                                 <div class="col-lg-7 text-white">
@@ -72,16 +71,16 @@ $slides = [
                                     </span>
 
                                     <?php if ($index === 0) : ?>
-                                        <h1 class="display-4 fw-bold mb-3">
+                                        <h1 class="display-4 fw-bold mb-3 about-banner-title">
                                             <?php echo esc_html($slide['title']); ?>
                                         </h1>
                                     <?php else : ?>
-                                        <h2 class="display-4 fw-bold mb-3">
+                                        <h2 class="display-4 fw-bold mb-3 about-banner-title">
                                             <?php echo esc_html($slide['title']); ?>
                                         </h2>
                                     <?php endif; ?>
 
-                                    <p class="fs-5 text-white-50 mb-0">
+                                    <p class="fs-5 text-white-50 mb-0 about-banner-description">
                                         <?php echo esc_html($slide['description']); ?>
                                     </p>
 
@@ -92,7 +91,6 @@ $slides = [
                     </div>
                 </div>
             <?php endforeach; ?>
-
         </div>
 
         <button class="carousel-control-prev" type="button"
