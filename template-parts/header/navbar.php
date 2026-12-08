@@ -57,10 +57,14 @@ if ($current_url === 'training') : ?>
                 </div>
             </nav>
 
-            <div class="container-fluid px-3 px-md-4 px-xl-5 py-5">
-                <div class="py-2 border-start border-primary border-2 ps-3">
-                    <h2 class="fs-3 fw-bold mb-2">Tentang Kami</h2>
-                    <p class="fs-6 mb-0">Mengenal lebih dekat perusahaan dan layanan kami.</p>
+           <div class="container custom-container px-3 px-md-4 px-xl-5 py-5">
+                <div class="py-2">
+                    <h5 class="fs-6 mb-2">Program Pelatihan</h5>
+
+                    <div class="border-start border-primary border-2 ps-3">
+                        <h2 class="mb-0">Kembangkan Kompetensi, Siapkan</h2>
+                        <h2 class="mb-0">Diri Untuk Tantangan Profesional</h2>
+                    </div>
                 </div>
             </div>
 
