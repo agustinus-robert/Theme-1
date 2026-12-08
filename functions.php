@@ -103,6 +103,14 @@ function my_theme_assets()
         '1.0.0',
         true
     );
+
+    wp_enqueue_script(
+        'theme-global',
+        $theme_uri . '/assets/js/global.js',
+        ['jquery', 'toastr'],
+        filemtime($theme_path . '/assets/js/global.js'),
+        true
+    );
 }
 
 add_action('wp_enqueue_scripts', 'my_theme_assets');

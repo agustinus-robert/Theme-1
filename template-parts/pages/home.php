@@ -510,40 +510,44 @@ $information_lists = [
             </div>
 
             <div class="col-lg-4" id="pendaftaran">
-
                 <div class="card border rounded-4 shadow-sm">
                     <div class="card-body p-4">
-
-                        <form>
+                        <form id="homeRegistrationForm" method="POST" action="">
 
                             <?php
                             $form_fields = [
                                 [
+                                    'name' => 'name',
                                     'label' => 'Nama Lengkap',
                                     'type' => 'text',
                                     'placeholder' => 'Isikan nama lengkap Anda',
                                 ],
                                 [
+                                    'name' => 'company',
                                     'label' => 'Nama Perusahaan',
                                     'type' => 'text',
                                     'placeholder' => 'Masukkan nama perusahaan',
                                 ],
                                 [
+                                    'name' => 'email',
                                     'label' => 'Email',
                                     'type' => 'email',
                                     'placeholder' => 'Masukkan email Anda',
                                 ],
                                 [
+                                    'name' => 'phone',
                                     'label' => 'No Hp',
-                                    'type' => 'text',
+                                    'type' => 'tel',
                                     'placeholder' => 'Masukkan nomor hp Anda',
                                 ],
                                 [
+                                    'name' => 'training',
                                     'label' => 'Judul Pelatihan',
                                     'type' => 'text',
                                     'placeholder' => 'Masukkan judul pelatihan',
                                 ],
-                                    [
+                                [
+                                    'name' => 'message',
                                     'label' => 'Pesan',
                                     'type' => 'text',
                                     'placeholder' => 'Tulis pesan Anda',
@@ -560,8 +564,10 @@ $information_lists = [
 
                                     <input
                                         type="<?php echo esc_attr($field['type']); ?>"
+                                        name="<?php echo esc_attr($field['name']); ?>"
                                         class="form-control rounded-4"
                                         placeholder="<?php echo esc_attr($field['placeholder']); ?>"
+                                        required
                                     >
                                 </div>
                             <?php endforeach; ?>
@@ -575,7 +581,6 @@ $information_lists = [
 
                     </div>
                 </div>
-
             </div>
 
         </div>
