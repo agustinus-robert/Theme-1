@@ -1,5 +1,5 @@
 
-<footer class="bg-dark text-white mt-5 pt-5 pb-3">
+<footer class="bg-dark text-white">
     <div class="container">
 
         <div class="row g-4">
