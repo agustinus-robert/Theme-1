@@ -133,26 +133,4 @@ Jika ingin menginstal tema secara manual, ikuti langkah berikut:
 8. Temukan tema **Company**.
 9. Klik **Activate** untuk mengaktifkannya.
 
-## Konfigurasi Setelah Instalasi
-
-Setelah tema berhasil diaktifkan, lakukan konfigurasi berikut.
-
-### 1. Mengatur Halaman Beranda
-
-1. Buka menu **Settings → Reading**.
-2. Pada bagian _Your homepage displays_, pilih **A static page**.
-3. Pilih halaman yang akan digunakan sebagai Homepage.
-4. Klik **Save Changes**.
-
-### 2. Membuat Halaman Website
-
-Buat halaman yang dibutuhkan melalui menu **Pages → Add New**, seperti:
-
-- Beranda
-- Tentang Kami
-- Pelatihan
-- Artikel
-- Aktivitas
-- Kontak
-
 **Developed with WordPress, Bootstrap, and jQuery.**
