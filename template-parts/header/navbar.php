@@ -43,6 +43,9 @@ if ($current_url === 'training') : ?>
                                 <a class="nav-link active" href="<?php echo esc_url(home_url('/training')); ?>">Pelatihan</a>
                             </li>
                             <li class="nav-item">
+                                <a class="nav-link active" href="<?php echo esc_url(home_url('/article')); ?>">Artikel</a>
+                            </li>
+                            <li class="nav-item">
                                 <a class="nav-link" href="<?php echo esc_url(home_url('/contact')); ?>">Kontak</a>
                             </li>
                         </ul>
@@ -102,6 +105,9 @@ if ($current_url === 'training') : ?>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link active" href="<?php echo esc_url(home_url('/training')); ?>">Pelatihan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="<?php echo esc_url(home_url('/article')); ?>">Artikel</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="<?php echo esc_url(home_url('/contact')); ?>">Kontak</a>
