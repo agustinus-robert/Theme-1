@@ -86,38 +86,13 @@ cd wp-content/themes/
 4. Clone repository tema:
 
 ```bash
-git clone https://github.com/username/repository.git company
+git clone https://github.com/agustinus-robert/Theme-1.git company
 ```
-
-Ganti URL repository dengan URL repository Git yang sebenarnya.
 
 5. Setelah proses clone selesai, login ke Dashboard WordPress.
 6. Buka menu **Appearance → Themes**.
 7. Temukan tema **Company**.
 8. Klik **Activate** untuk mengaktifkan tema.
-
-#### Memperbarui Tema
-
-Untuk mengambil perubahan terbaru dari repository, masuk ke direktori tema:
-
-```bash
-cd wp-content/themes/company
-```
-
-Kemudian jalankan:
-
-```bash
-git pull origin main
-```
-
-Perintah tersebut akan mengambil perubahan terbaru dari branch `main`.
-
-**Catatan:**
-
-- Pastikan Git sudah terinstal.
-- Pastikan repository dapat diakses.
-- Untuk repository private, pastikan autentikasi Git sudah dikonfigurasi.
-- Sebaiknya lakukan commit terhadap perubahan lokal sebelum menjalankan `git pull`.
 
 ### 2. Instalasi secara Manual
 
