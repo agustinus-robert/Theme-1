@@ -49,3 +49,20 @@ document.addEventListener("DOMContentLoaded", function () {
     emptyMessage.classList.toggle("d-none", visibleCount > 0);
   });
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+  const contactForm = document.getElementById("contactForm");
+
+  if (contactForm) {
+    contactForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      toastr.success(
+        "Pesan Anda berhasil dikirim. Terima kasih telah menghubungi kami!",
+        "Berhasil",
+      );
+
+      contactForm.reset();
+    });
+  }
+});
