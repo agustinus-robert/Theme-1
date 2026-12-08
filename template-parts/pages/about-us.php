@@ -61,29 +61,31 @@ $slides = [
                         >
 
                         <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center"
-                            style="background: linear-gradient(90deg, rgba(0,0,0,.8), rgba(0,0,0,.2));">
+                             style="background: linear-gradient(90deg, rgba(0,0,0,.8), rgba(0,0,0,.2));">
 
                             <div class="container">
-                                <div class="col-lg-7 text-white">
+                                <div class="row">
+                                    <div class="col-12 col-lg-7 text-white">
 
-                                    <span class="badge <?php echo esc_attr($slide['badge_class']); ?> rounded-pill px-3 py-2 mb-3">
-                                        <?php echo esc_html($slide['badge']); ?>
-                                    </span>
+                                        <span class="badge <?php echo esc_attr($slide['badge_class']); ?> rounded-pill px-3 py-2 mb-3">
+                                            <?php echo esc_html($slide['badge']); ?>
+                                        </span>
 
-                                    <?php if ($index === 0) : ?>
-                                        <h1 class="display-4 fw-bold mb-3 about-banner-title">
-                                            <?php echo esc_html($slide['title']); ?>
-                                        </h1>
-                                    <?php else : ?>
-                                        <h2 class="display-4 fw-bold mb-3 about-banner-title">
-                                            <?php echo esc_html($slide['title']); ?>
-                                        </h2>
-                                    <?php endif; ?>
+                                        <?php if ($index === 0) : ?>
+                                            <h1 class="display-4 fw-bold mb-3 about-banner-title">
+                                                <?php echo esc_html($slide['title']); ?>
+                                            </h1>
+                                        <?php else : ?>
+                                            <h2 class="display-4 fw-bold mb-3 about-banner-title">
+                                                <?php echo esc_html($slide['title']); ?>
+                                            </h2>
+                                        <?php endif; ?>
 
-                                    <p class="fs-5 text-white-50 mb-0 about-banner-description">
-                                        <?php echo esc_html($slide['description']); ?>
-                                    </p>
+                                        <p class="fs-5 text-white-50 mb-0 about-banner-description">
+                                            <?php echo esc_html($slide['description']); ?>
+                                        </p>
 
+                                    </div>
                                 </div>
                             </div>
 
@@ -109,10 +111,11 @@ $slides = [
 
     <div class="container py-4">
 
-        <div class="row align-items-center g-5 mb-5">
+        <div class="row align-items-center g-4 g-lg-5 mb-5">
 
-            <div class="col-lg-5">
+            <div class="col-12 col-lg-5">
                 <span class="text-primary fw-semibold">SIAPA KAMI</span>
+
                 <h2 class="fw-bold mt-2 mb-4">
                     Mengenal Lebih Dekat Komitmen Kami terhadap Keselamatan Kerja
                 </h2>
@@ -132,7 +135,7 @@ $slides = [
                 </p>
             </div>
 
-            <div class="col-lg-7">
+            <div class="col-12 col-lg-7">
                 <img
                     src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=85"
                     class="w-100 rounded-4 shadow"
@@ -145,22 +148,30 @@ $slides = [
 
         <div class="text-center mt-5 mb-4">
             <span class="text-primary fw-semibold">ARAH DAN TUJUAN</span>
-            <h2 class="fw-bold mt-2">Visi & Misi Kami</h2>
+
+            <h2 class="fw-bold mt-2">
+                Visi & Misi Kami
+            </h2>
+
             <p class="text-secondary">
                 Mewujudkan tenaga kerja yang kompeten, profesional, dan mengutamakan keselamatan.
             </p>
         </div>
 
-        <div class="row g-4 mb-5">
+        <div class="row g-3 g-lg-4 mb-5">
 
-            <div class="col-lg-6">
+            <div class="col-12 col-lg-6">
                 <div class="h-100 p-4 p-lg-5 rounded-4 border">
+
                     <div class="d-flex align-items-center gap-3 mb-4">
-                        <div class="d-flex align-items-center justify-content-center rounded-3 bg-primary text-white"
+                        <div class="d-flex align-items-center justify-content-center rounded-3 bg-primary text-white flex-shrink-0"
                              style="width: 55px; height: 55px;">
                             <i class="fa-solid fa-eye fa-xl"></i>
                         </div>
-                        <h3 class="fw-bold mb-0">Visi</h3>
+
+                        <h3 class="fw-bold mb-0">
+                            Visi
+                        </h3>
                     </div>
 
                     <p class="text-secondary lh-lg mb-0">
@@ -169,43 +180,62 @@ $slides = [
                         profesional, serta berkontribusi dalam menciptakan
                         lingkungan kerja yang aman dan produktif.
                     </p>
+
                 </div>
             </div>
 
-            <div class="col-lg-6">
+            <div class="col-12 col-lg-6">
                 <div class="h-100 p-4 p-lg-5 rounded-4 border">
+
                     <div class="d-flex align-items-center gap-3 mb-4">
-                        <div class="d-flex align-items-center justify-content-center rounded-3 bg-primary text-white"
+                        <div class="d-flex align-items-center justify-content-center rounded-3 bg-primary text-white flex-shrink-0"
                              style="width: 55px; height: 55px;">
                             <i class="fa-solid fa-bullseye fa-xl"></i>
                         </div>
-                        <h3 class="fw-bold mb-0">Misi</h3>
+
+                        <h3 class="fw-bold mb-0">
+                            Misi
+                        </h3>
                     </div>
 
                     <ul class="list-unstyled text-secondary lh-lg mb-0">
+
                         <li class="d-flex gap-2 mb-2">
-                            <i class="fa-solid fa-check text-primary mt-2"></i>
-                            Menyelenggarakan pelatihan keselamatan dan kesehatan kerja yang berkualitas.
+                            <i class="fa-solid fa-check text-primary mt-2 flex-shrink-0"></i>
+                            <span class="text-break">
+                                Menyelenggarakan pelatihan keselamatan dan kesehatan kerja yang berkualitas.
+                            </span>
                         </li>
+
                         <li class="d-flex gap-2 mb-2">
-                            <i class="fa-solid fa-check text-primary mt-2"></i>
-                            Meningkatkan pengetahuan dan keterampilan tenaga kerja dalam mengendalikan risiko.
+                            <i class="fa-solid fa-check text-primary mt-2 flex-shrink-0"></i>
+                            <span class="text-break">
+                                Meningkatkan pengetahuan dan keterampilan tenaga kerja dalam mengendalikan risiko.
+                            </span>
                         </li>
+
                         <li class="d-flex gap-2 mb-2">
-                            <i class="fa-solid fa-check text-primary mt-2"></i>
-                            Mendukung peningkatan kompetensi melalui pembinaan dan sertifikasi.
+                            <i class="fa-solid fa-check text-primary mt-2 flex-shrink-0"></i>
+                            <span class="text-break">
+                                Mendukung peningkatan kompetensi melalui pembinaan dan sertifikasi.
+                            </span>
                         </li>
+
                         <li class="d-flex gap-2">
-                            <i class="fa-solid fa-check text-primary mt-2"></i>
-                            Mendorong terciptanya budaya kerja yang aman, sehat, dan produktif.
+                            <i class="fa-solid fa-check text-primary mt-2 flex-shrink-0"></i>
+                            <span class="text-break">
+                                Mendorong terciptanya budaya kerja yang aman, sehat, dan produktif.
+                            </span>
                         </li>
+
                     </ul>
+
                 </div>
             </div>
 
         </div>
 
-        <div class="rounded-4 p-4 p-lg-5 text-center text-white"
+        <div class="rounded-4 p-3 p-md-4 p-lg-5 text-center text-white"
              style="background: linear-gradient(120deg, #0d6efd, #084298);">
 
             <h3 class="fw-bold mb-3">

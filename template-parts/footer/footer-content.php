@@ -1,3 +1,4 @@
+
 <?php
 $company = $GLOBALS['company_data'];
 $theme_uri = get_template_directory_uri();
@@ -6,9 +7,9 @@ $theme_uri = get_template_directory_uri();
 <footer class="site-footer bg-dark text-white">
     <div class="container custom-container py-4 pb-5">
 
-        <div class="row g-5">
+        <div class="row g-4 g-lg-5">
 
-            <div class="col-lg-6">
+            <div class="col-12 col-lg-6">
 
                 <div class="d-flex flex-column align-items-start gap-2 mb-4">
                     <?php if (!empty($company['logo_white'])) : ?>
@@ -29,12 +30,12 @@ $theme_uri = get_template_directory_uri();
                 <div class="footer-info border-top border-secondary pt-4 mb-4">
                     <h6 class="fw-bold mb-3">Alamat Perusahaan</h6>
 
-                    <p class="text-white-50 mb-0">
+                    <p class="text-white-50 mb-0 text-break">
                         <?php echo esc_html($company['address']); ?>
                     </p>
                 </div>
 
-               <div class="footer-info border-top border-secondary pt-4">
+                <div class="footer-info border-top border-secondary pt-4">
                     <?php if (!empty($company['certification']) && is_array($company['certification'])) : ?>
                         <div class="d-flex flex-wrap gap-3">
 
@@ -45,7 +46,8 @@ $theme_uri = get_template_directory_uri();
                                         <?php echo esc_html($group['label']); ?>
                                     </span>
 
-                                    <div class="d-flex align-items-center justify-content-center gap-2">
+                                    <div class="d-flex flex-wrap align-items-center justify-content-center gap-2">
+
                                         <?php foreach ($group['images'] as $certification) : ?>
 
                                             <?php if (stripos($certification, 'alpk') !== false) : ?>
@@ -53,6 +55,7 @@ $theme_uri = get_template_directory_uri();
                                                     <img
                                                         src="<?php echo esc_url($theme_uri . '/assets/images/' . $certification); ?>"
                                                         alt="<?php echo esc_attr(pathinfo($certification, PATHINFO_FILENAME)); ?>"
+                                                        class="img-fluid"
                                                     >
                                                 </div>
                                             <?php else : ?>
@@ -60,11 +63,13 @@ $theme_uri = get_template_directory_uri();
                                                     <img
                                                         src="<?php echo esc_url($theme_uri . '/assets/images/' . $certification); ?>"
                                                         alt="<?php echo esc_attr(pathinfo($certification, PATHINFO_FILENAME)); ?>"
+                                                        class="img-fluid"
                                                     >
                                                 </div>
                                             <?php endif; ?>
 
                                         <?php endforeach; ?>
+
                                     </div>
 
                                 </div>
@@ -76,7 +81,7 @@ $theme_uri = get_template_directory_uri();
 
             </div>
 
-           <div class="col-6 col-lg-3">
+            <div class="col-12 col-sm-6 col-lg-3">
                 <h5 class="fw-bold mb-4">Navigasi</h5>
 
                 <ul class="list-unstyled footer-menu">
@@ -100,7 +105,6 @@ $theme_uri = get_template_directory_uri();
                             Artikel
                         </a>
                     </li>
-
                     <li>
                         <a href="<?php echo esc_url(home_url('/contact/')); ?>">
                             Kontak
@@ -109,32 +113,36 @@ $theme_uri = get_template_directory_uri();
                 </ul>
             </div>
 
-           <div class="col-6 col-lg-3">
+            <div class="col-12 col-sm-6 col-lg-3">
                 <h5 class="fw-bold mb-4">Butuh Bantuan?</h5>
 
                 <div class="footer-contact-item d-flex gap-3 mb-4">
-                    <div class="footer-contact-icon">
+                    <div class="footer-contact-icon flex-shrink-0">
                         <i class="fa-solid fa-phone"></i>
                     </div>
 
-                    <div>
+                    <div class="text-break">
                         <div class="fw-semibold">Kontak</div>
-                        <a href="tel:<?php echo esc_attr(preg_replace('/[^0-9+]/', '', $company['phone'])); ?>"
-                            class="text-white-50 text-decoration-none">
+                        <a
+                            href="tel:<?php echo esc_attr(preg_replace('/[^0-9+]/', '', $company['phone'])); ?>"
+                            class="text-white-50 text-decoration-none"
+                        >
                             <?php echo esc_html($company['phone']); ?>
                         </a>
                     </div>
                 </div>
 
                 <div class="footer-contact-item d-flex gap-3">
-                    <div class="footer-contact-icon">
+                    <div class="footer-contact-icon flex-shrink-0">
                         <i class="fa-solid fa-envelope"></i>
                     </div>
 
-                    <div>
+                    <div class="text-break">
                         <div class="fw-semibold">Email</div>
-                        <a href="mailto:<?php echo esc_attr($company['email']); ?>"
-                            class="text-white-50 text-decoration-none">
+                        <a
+                            href="mailto:<?php echo esc_attr($company['email']); ?>"
+                            class="text-white-50 text-decoration-none"
+                        >
                             <?php echo esc_html($company['email']); ?>
                         </a>
                     </div>
@@ -144,16 +152,16 @@ $theme_uri = get_template_directory_uri();
         </div>
 
         <div class="border-top border-secondary mt-5 pt-4 pb-4">
-            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 w-100">
 
-                <div class="text-white-50">
+                <div class="text-white-50 text-center text-md-start">
                     <small>
                         &copy; <?php echo esc_html(wp_date('Y')); ?>
                         <?php echo esc_html($company['name']); ?>. All Rights Reserved.
                     </small>
                 </div>
 
-                <div class="d-flex align-items-center gap-3 footer-social">
+                <div class="d-flex align-items-center justify-content-center flex-wrap gap-3 footer-social">
                     <?php if (!empty($company['linkedin'])) : ?>
                         <a href="<?php echo esc_url($company['linkedin']); ?>" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                             <i class="fa-brands fa-linkedin-in"></i>
@@ -187,5 +195,6 @@ $theme_uri = get_template_directory_uri();
 
             </div>
         </div>
+
     </div>
 </footer>
