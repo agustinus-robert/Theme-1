@@ -125,8 +125,8 @@ $information_lists = [
     </section>
 </div>
 
-<section class="banner-gray-custom container custom-container">
-        <div class="row text-center mt-5 g-3">
+<section class="banner-gray-custom">
+        <div class="container custom-container row text-center mt-5 g-3">
         <?php
         $statistics = [
             [
@@ -437,7 +437,7 @@ $information_lists = [
                                             <div class="col-md-6 col-lg-4">
 
                                                 <a
-                                                    href="<?php echo esc_url(home_url('/pendaftaran/' . $slug . '/')); ?>"
+                                                    href="<?php echo esc_url(home_url('/registration/' . $slug . '/')); ?>"
                                                     class="text-decoration-none text-dark d-block h-100"
                                                 >
 
