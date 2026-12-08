@@ -1,11 +1,12 @@
-
 <?php
 $current_url = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
+$theme_uri = get_template_directory_uri();
+$logo_url = $theme_uri . '/assets/images/logo-white.png';
 
 if ($current_url === 'training') : ?>
     <div class="position-relative text-white"
         style="
-            background-image: url('<?php echo esc_url(get_template_directory_uri() . '/assets/images/training.jpg'); ?>');
+            background-image: url('<?php echo esc_url($theme_uri . '/assets/images/training.jpg'); ?>');
             background-size: cover;
             background-position: center 30%;
             min-height: 500px;
@@ -17,8 +18,10 @@ if ($current_url === 'training') : ?>
             <nav class="navbar navbar-expand-lg navbar-dark">
                 <div class="container custom-container">
 
-                    <a class="navbar-brand fw-bold" href="<?php echo esc_url(home_url('/')); ?>">
-                        <?php bloginfo('name'); ?>
+                    <a class="navbar-brand" href="<?php echo esc_url(home_url('/')); ?>">
+                        <img src="<?php echo esc_url($logo_url); ?>"
+                            alt="<?php bloginfo('name'); ?>"
+                            style="height: 55px; width: auto; object-fit: contain;">
                     </a>
 
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -57,7 +60,7 @@ if ($current_url === 'training') : ?>
                 </div>
             </nav>
 
-           <div class="container custom-container px-3 px-md-4 px-xl-5 py-5">
+            <div class="container custom-container px-3 px-md-4 px-xl-5 py-5">
                 <div class="py-2">
                     <h5 class="fs-6 mb-2">Program Pelatihan</h5>
 
@@ -76,8 +79,10 @@ if ($current_url === 'training') : ?>
     <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
         <div class="container custom-container">
 
-            <a class="navbar-brand fw-bold" href="<?php echo esc_url(home_url('/')); ?>">
-                <?php bloginfo('name'); ?>
+            <a class="navbar-brand" href="<?php echo esc_url(home_url('/')); ?>">
+                <img src="<?php echo esc_url($logo_url); ?>"
+                    alt="<?php bloginfo('name'); ?>"
+                   style="height: 85px; width: auto; object-fit: contain;">
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
