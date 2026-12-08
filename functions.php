@@ -111,6 +111,27 @@ function my_theme_assets()
         filemtime($theme_path . '/assets/js/global.js'),
         true
     );
+
+
+    $GLOBALS['company_data'] = [
+        'logo_regular' => 'logo.png',
+        'logo_white' => 'logo-white.png',
+        'name' => 'Fresh Consultant',
+        'address' => 'No. 41/B1, Perum Nitikan Jaya Residence Jl. Nitikan Baru, Sorosutan, Kec. Umbulharjo, Kota
+Yogyakarta, Daerah Istimewa Yogyakarta 55162',
+        'phone' => '(0274) 442-1986',
+        'email' => 'fresh_consultant@yahoo.com',
+        'facebook' => '#',
+        'instagram' => '#',
+        'linkedin' => '#',
+        'youtube' => '#',
+        'tiktok' => '#',
+        'certification' => [
+            'iso-9001.jpg',
+            'iso-45001.webp'
+        ]
+    ];
+
 }
 
 add_action('wp_enqueue_scripts', 'my_theme_assets');
