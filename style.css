@@ -467,6 +467,28 @@ Text Domain: company-theme
   flex-shrink: 0;
 }
 
+.footer-contact-icon {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: #fff;
+}
+
+.footer-contact-item a {
+  font-size: 14px;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.footer-contact-item a:hover {
+  color: #fff !important;
+}
+
 .footer-certification-iso img,
 .footer-certification-alpk img {
   width: 100%;
@@ -478,4 +500,22 @@ Text Domain: company-theme
   .site-footer .row {
     --bs-gutter-y: 2rem;
   }
+}
+
+.footer-social a {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.65);
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.footer-social a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.2);
 }
