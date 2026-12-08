@@ -1,4 +1,5 @@
-<?php 
+
+<?php
 $current_url = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
 
 if ($current_url === 'training') : ?>
@@ -14,7 +15,7 @@ if ($current_url === 'training') : ?>
         <div class="position-relative">
 
             <nav class="navbar navbar-expand-lg navbar-dark">
-                <div class="container-fluid px-3 px-md-4 px-xl-5">
+                <div class="container custom-container">
 
                     <a class="navbar-brand fw-bold" href="<?php echo esc_url(home_url('/')); ?>">
                         <?php bloginfo('name'); ?>
@@ -27,14 +28,14 @@ if ($current_url === 'training') : ?>
 
                     <div class="collapse navbar-collapse" id="mainNavbar">
 
-                        <ul class="navbar-nav mb-2 mb-lg-0">
+                        <ul class="navbar-nav gap-lg-4 mb-2 mb-lg-0">
                             <li class="nav-item">
                                 <a class="nav-link" href="<?php echo esc_url(home_url('/')); ?>">Beranda</a>
                             </li>
                             <li class="nav-item">
                                 <a class="nav-link active" href="<?php echo esc_url(home_url('/about-us')); ?>">Tentang Kami</a>
                             </li>
-                             <li class="nav-item">
+                            <li class="nav-item">
                                 <a class="nav-link active" href="<?php echo esc_url(home_url('/training')); ?>">Pelatihan</a>
                             </li>
                             <li class="nav-item">
@@ -57,18 +58,19 @@ if ($current_url === 'training') : ?>
             </nav>
 
             <div class="container-fluid px-3 px-md-4 px-xl-5 py-5">
-            <div class="py-2 border-start border-primary border-2 ps-3">
-                <h2 class="fs-3 fw-bold mb-2">Tentang Kami</h2>
-                <p class="fs-6 mb-0">Mengenal lebih dekat perusahaan dan layanan kami.</p>
+                <div class="py-2 border-start border-primary border-2 ps-3">
+                    <h2 class="fs-3 fw-bold mb-2">Tentang Kami</h2>
+                    <p class="fs-6 mb-0">Mengenal lebih dekat perusahaan dan layanan kami.</p>
+                </div>
             </div>
-        </div>
+
         </div>
     </div>
 
 <?php else : ?>
 
     <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
-        <div class="container-fluid px-3 px-md-4 px-xl-5">
+        <div class="container custom-container">
 
             <a class="navbar-brand fw-bold" href="<?php echo esc_url(home_url('/')); ?>">
                 <?php bloginfo('name'); ?>
@@ -81,7 +83,7 @@ if ($current_url === 'training') : ?>
 
             <div class="collapse navbar-collapse" id="mainNavbar">
 
-                <ul class="navbar-nav mb-2 mb-lg-0">
+                <ul class="navbar-nav gap-lg-4 mb-2 mb-lg-0">
                     <li class="nav-item">
                         <a class="nav-link" href="<?php echo esc_url(home_url('/')); ?>">Beranda</a>
                     </li>
