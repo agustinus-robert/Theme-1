@@ -1,7 +1,8 @@
 <?php
 $current_url = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
 $theme_uri = get_template_directory_uri();
-$logo_url = $theme_uri . '/assets/images/logo-white.png';
+$logo_url = $theme_uri . '/assets/images/logo.png';
+$logo_url_white = $theme_uri . '/assets/images/logo-white.png';
 
 if ($current_url === 'training') : ?>
     <div class="position-relative text-white"
@@ -19,7 +20,7 @@ if ($current_url === 'training') : ?>
                 <div class="container custom-container">
 
                     <a class="navbar-brand" href="<?php echo esc_url(home_url('/')); ?>">
-                        <img src="<?php echo esc_url($logo_url); ?>"
+                        <img src="<?php echo esc_url($logo_url_white); ?>"
                             alt="<?php bloginfo('name'); ?>"
                             style="height: 55px; width: auto; object-fit: contain;">
                     </a>
