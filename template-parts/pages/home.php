@@ -72,7 +72,7 @@ $information_lists = [
 ];
 ?>
 
-<div class="container-fluid px-3 px-md-4 px-xl-5 py-lg-5">
+<div class="container custom-container">
 
     <section class="bg-body-tertiary py-5">
         <div class="row align-items-center g-5">
@@ -125,7 +125,7 @@ $information_lists = [
     </section>
 </div>
 
-<section class="banner-gray-custom">
+<section class="banner-gray-custom container custom-container">
         <div class="row text-center mt-5 g-3">
         <?php
         $statistics = [
@@ -158,324 +158,321 @@ $information_lists = [
     </div>
 </section>
 
-<div class="container-fluid px-3 px-md-4 px-xl-5 py-lg-5">
-    <section class="bg-white py-5" id="informasi">
-        <div class="container-fluid px-3 px-md-4 px-xl-5 py-lg-4">
+<section class="bg-white py-5" id="informasi">
+    <div class="container custom-container">
 
-            <div class="row g-5">
+        <div class="row">
 
-                <div class="col-lg-8">
+            <div class="col-lg-8">
 
-                    <ul class="nav nav-tabs custom-tabs mb-4" id="myTab" role="tablist">
-                        <li class="nav-item" role="presentation">
-                            <button
-                                class="nav-link active fw-semibold px-4 py-3"
-                                id="pelatihan-tab"
-                                data-bs-toggle="tab"
-                                data-bs-target="#pelatihan"
-                                type="button"
-                                role="tab"
-                                aria-controls="pelatihan"
-                                aria-selected="true"
-                            >
-                                Overview
-                            </button>
-                        </li>
-
-                        <li class="nav-item" role="presentation">
-                            <button
-                                class="nav-link fw-semibold px-4 py-3"
-                                id="#pelatihan-tab"
-                                data-bs-toggle="tab"
-                                data-bs-target="#pelatihan"
-                                type="button"
-                                role="tab"
-                                aria-controls="pelatihan"
-                                aria-selected="false"
-                            >
-                                Kurikulum
-                            </button>
-                        </li>
-
-                        <li class="nav-item" role="presentation">
-                            <button
-                                class="nav-link fw-semibold px-4 py-3"
-                                id="#pelatihan-tab"
-                                data-bs-toggle="tab"
-                                data-bs-target="#pelatihan"
-                                type="button"
-                                role="tab"
-                                aria-controls="pelatihan"
-                                aria-selected="false"
-                            >
-                                Persyaratan
-                            </button>
-                        </li>
-
-                        <li class="nav-item" role="presentation">
-                            <button
-                                class="nav-link fw-semibold px-4 py-3"
-                                id="#pelatihan-tab"
-                                data-bs-toggle="tab"
-                                data-bs-target="#pelatihan"
-                                type="button"
-                                role="tab"
-                                aria-controls="pelatihan"
-                                aria-selected="false"
-                            >
-                                Fasilitas
-                            </button>
-                        </li>
-
-                        <li class="nav-item" role="presentation">
-                            <button
-                                class="nav-link fw-semibold px-4 py-3"
-                                id="#pelatihan-tab"
-                                data-bs-toggle="tab"
-                                data-bs-target="#pelatihan"
-                                type="button"
-                                role="tab"
-                                aria-controls="pelatihan"
-                                aria-selected="false"
-                            >
-                                Training Method
-                            </button>
-                        </li>
-
-                         <li class="nav-item" role="presentation">
-                            <button
-                                class="nav-link fw-semibold px-4 py-3"
-                                id="#pelatihan-tab"
-                                data-bs-toggle="tab"
-                                data-bs-target="#pelatihan"
-                                type="button"
-                                role="tab"
-                                aria-controls="pelatihan"
-                                aria-selected="false"
-                            >
-                                Jadwal
-                            </button>
-                        </li>
-
-                        
-                    </ul>
-
-                    <div class="tab-content p-3 p-md-4" id="myTabContent">
-
-                        <div
-                            class="tab-pane fade show active"
-                            id="pelatihan"
-                            role="tabpanel"
-                            aria-labelledby="pelatihan-tab"
-                            tabindex="0"
+                <ul class="nav nav-tabs custom-tabs mb-4" id="myTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button
+                            class="nav-link active fw-semibold px-4 py-3"
+                            id="pelatihan-tab"
+                            data-bs-toggle="tab"
+                            data-bs-target="#pelatihan"
+                            type="button"
+                            role="tab"
+                            aria-controls="pelatihan"
+                            aria-selected="true"
                         >
+                            Overview
+                        </button>
+                    </li>
 
-                            <div class="mb-5">
+                    <li class="nav-item" role="presentation">
+                        <button
+                            class="nav-link fw-semibold px-4 py-3"
+                            id="#pelatihan-tab"
+                            data-bs-toggle="tab"
+                            data-bs-target="#pelatihan"
+                            type="button"
+                            role="tab"
+                            aria-controls="pelatihan"
+                            aria-selected="false"
+                        >
+                            Kurikulum
+                        </button>
+                    </li>
 
-                                <h4 class="text-primary-emphasis mb-3">
-                                    Tentang Pelatihan
-                                </h4>
+                    <li class="nav-item" role="presentation">
+                        <button
+                            class="nav-link fw-semibold px-4 py-3"
+                            id="#pelatihan-tab"
+                            data-bs-toggle="tab"
+                            data-bs-target="#pelatihan"
+                            type="button"
+                            role="tab"
+                            aria-controls="pelatihan"
+                            aria-selected="false"
+                        >
+                            Persyaratan
+                        </button>
+                    </li>
 
-                                <p class="text-secondary lh-lg">
-                                    Terjatuh dari ketinggian adalah salah satu penyebab kematian paling umum di lokasi kontruksi,
-                                    tetapi dalam setiap jenis usaha, bekerja di ketinggian adalah kegiatan beresiko tinggi. Bekerja dari tangga, perancah
-                                    dan platform adalah contoh yang jelas, tetapi ada banyak kegiatan yang lebih dimana orang dituntut untuk bekerja di ketinggain.
-                                    Contohnya termasuk bekerja pada atap dan di atas tangki, lubang dan struktur. Bahkan mengubah lampu
-                                    langit-langit di kantor melibatkan bekerja di ketinggian. Pelatihan kesadaran "Bekerja di ketinggian" dirancang
-                                    untuk menyediakan personil dengan kemampuan untuk mengenali potensi cedera serius saat bekerja di ketinggian dan menentukan
-                                    metode yang aman yang tersedia untuk meminimalkan resiko. Mengurangi kecelakaan di tempat kerja adalah praktik 
-                                    manejemen yang baik. Bukan hanya tidak membuat tenaga kerja Anda bahagia, tetapi Anda akan menghemat uang
-                                    melalui meningkatkan output dan mengurangi resiko denda dan klaim kompensasi. Aktivitas kerja banyak 
-                                    yang melibatkan bekerja di ketinggian. Pelatihan ini dirancang untuk membekali pekerja dengan pengaturan dan 
-                                    keterampilan untuk bekerja dengan aman dalam setiap situasi ketinggian.
-                                </p>
+                    <li class="nav-item" role="presentation">
+                        <button
+                            class="nav-link fw-semibold px-4 py-3"
+                            id="#pelatihan-tab"
+                            data-bs-toggle="tab"
+                            data-bs-target="#pelatihan"
+                            type="button"
+                            role="tab"
+                            aria-controls="pelatihan"
+                            aria-selected="false"
+                        >
+                            Fasilitas
+                        </button>
+                    </li>
 
-                                <p class="text-secondary lh-lg">
-                                    Melalui program ini, peserta akan mendapatkan
-                                    pemahaman mengenai prosedur keselamatan kerja,
-                                    identifikasi bahaya, penggunaan alat pelindung
-                                    diri, serta tindakan penanganan keadaan darurat.
-                                </p>
+                    <li class="nav-item" role="presentation">
+                        <button
+                            class="nav-link fw-semibold px-4 py-3"
+                            id="#pelatihan-tab"
+                            data-bs-toggle="tab"
+                            data-bs-target="#pelatihan"
+                            type="button"
+                            role="tab"
+                            aria-controls="pelatihan"
+                            aria-selected="false"
+                        >
+                            Training Method
+                        </button>
+                    </li>
 
-                            </div>
+                        <li class="nav-item" role="presentation">
+                        <button
+                            class="nav-link fw-semibold px-4 py-3"
+                            id="#pelatihan-tab"
+                            data-bs-toggle="tab"
+                            data-bs-target="#pelatihan"
+                            type="button"
+                            role="tab"
+                            aria-controls="pelatihan"
+                            aria-selected="false"
+                        >
+                            Jadwal
+                        </button>
+                    </li>
 
-                            <div class="mb-4">
+                    
+                </ul>
 
-                                <h1 class="text-primary-emphasis mb-3">
-                                    Modul yang Dipelajari
-                                </h1>
+                <div class="tab-content p-3 p-md-4" id="myTabContent">
 
-                                <div class="accordion" id="accordionExample">
+                    <div
+                        class="tab-pane fade show active"
+                        id="pelatihan"
+                        role="tabpanel"
+                        aria-labelledby="pelatihan-tab"
+                        tabindex="0"
+                    >
 
-                                    <?php foreach ($modules as $index => $module) : ?>
+                        <div class="mb-5">
 
-                                        <div class="accordion-item border rounded-2 mb-3 overflow-hidden">
+                            <h4 class="text-primary-emphasis mb-3">
+                                Tentang Pelatihan
+                            </h4>
 
-                                            <h2 class="accordion-header" id="heading<?php echo $index; ?>">
-                                                <button
-                                                    class="accordion-button fw-semibold <?php echo $index !== 0 ? 'collapsed' : ''; ?>"
-                                                    type="button"
-                                                    data-bs-toggle="collapse"
-                                                    data-bs-target="#collapse<?php echo $index; ?>"
-                                                    aria-expanded="<?php echo $index === 0 ? 'true' : 'false'; ?>"
-                                                    aria-controls="collapse<?php echo $index; ?>"
-                                                >
-                                                    <?php echo esc_html($module['title']); ?>
-                                                </button>
-                                            </h2>
+                            <p class="text-secondary lh-lg">
+                                Terjatuh dari ketinggian adalah salah satu penyebab kematian paling umum di lokasi kontruksi,
+                                tetapi dalam setiap jenis usaha, bekerja di ketinggian adalah kegiatan beresiko tinggi. Bekerja dari tangga, perancah
+                                dan platform adalah contoh yang jelas, tetapi ada banyak kegiatan yang lebih dimana orang dituntut untuk bekerja di ketinggain.
+                                Contohnya termasuk bekerja pada atap dan di atas tangki, lubang dan struktur. Bahkan mengubah lampu
+                                langit-langit di kantor melibatkan bekerja di ketinggian. Pelatihan kesadaran "Bekerja di ketinggian" dirancang
+                                untuk menyediakan personil dengan kemampuan untuk mengenali potensi cedera serius saat bekerja di ketinggian dan menentukan
+                                metode yang aman yang tersedia untuk meminimalkan resiko. Mengurangi kecelakaan di tempat kerja adalah praktik 
+                                manejemen yang baik. Bukan hanya tidak membuat tenaga kerja Anda bahagia, tetapi Anda akan menghemat uang
+                                melalui meningkatkan output dan mengurangi resiko denda dan klaim kompensasi. Aktivitas kerja banyak 
+                                yang melibatkan bekerja di ketinggian. Pelatihan ini dirancang untuk membekali pekerja dengan pengaturan dan 
+                                keterampilan untuk bekerja dengan aman dalam setiap situasi ketinggian.
+                            </p>
 
-                                            <div
-                                                id="collapse<?php echo $index; ?>"
-                                                class="accordion-collapse collapse <?php echo $index === 0 ? 'show' : ''; ?>"
-                                                aria-labelledby="heading<?php echo $index; ?>"
-                                                data-bs-parent="#accordionExample"
+                            <p class="text-secondary lh-lg">
+                                Melalui program ini, peserta akan mendapatkan
+                                pemahaman mengenai prosedur keselamatan kerja,
+                                identifikasi bahaya, penggunaan alat pelindung
+                                diri, serta tindakan penanganan keadaan darurat.
+                            </p>
+
+                        </div>
+
+                        <div class="mb-4">
+
+                            <h1 class="text-primary-emphasis mb-3">
+                                Modul yang Dipelajari
+                            </h1>
+
+                            <div class="accordion" id="accordionExample">
+
+                                <?php foreach ($modules as $index => $module) : ?>
+
+                                    <div class="accordion-item border rounded-2 mb-3 overflow-hidden">
+
+                                        <h2 class="accordion-header" id="heading<?php echo $index; ?>">
+                                            <button
+                                                class="accordion-button fw-semibold <?php echo $index !== 0 ? 'collapsed' : ''; ?>"
+                                                type="button"
+                                                data-bs-toggle="collapse"
+                                                data-bs-target="#collapse<?php echo $index; ?>"
+                                                aria-expanded="<?php echo $index === 0 ? 'true' : 'false'; ?>"
+                                                aria-controls="collapse<?php echo $index; ?>"
                                             >
+                                                <?php echo esc_html($module['title']); ?>
+                                            </button>
+                                        </h2>
 
-                                                <div class="accordion-body text-secondary lh-lg">
+                                        <div
+                                            id="collapse<?php echo $index; ?>"
+                                            class="accordion-collapse collapse <?php echo $index === 0 ? 'show' : ''; ?>"
+                                            aria-labelledby="heading<?php echo $index; ?>"
+                                            data-bs-parent="#accordionExample"
+                                        >
 
-                                                    <?php if ($module['description']) : ?>
-                                                        <p>
-                                                            <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
-                                                            <?php echo esc_html($module['description']); ?>
-                                                        </p>
-                                                    <?php endif; ?>
+                                            <div class="accordion-body text-secondary lh-lg">
 
-                                                    <?php if ($module['items']) : ?>
-                                                        <ul class="list-group list-group-flush">
+                                                <?php if ($module['description']) : ?>
+                                                    <p>
+                                                        <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
+                                                        <?php echo esc_html($module['description']); ?>
+                                                    </p>
+                                                <?php endif; ?>
 
-                                                            <?php foreach ($module['items'] as $item) : ?>
-                                                                <li class="list-group-item">
-                                                                    <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
-                                                                    <?php echo esc_html($item); ?>
-                                                                </li>
-                                                            <?php endforeach; ?>
+                                                <?php if ($module['items']) : ?>
+                                                    <ul class="list-group list-group-flush">
 
-                                                        </ul>
-                                                    <?php endif; ?>
+                                                        <?php foreach ($module['items'] as $item) : ?>
+                                                            <li class="list-group-item">
+                                                                <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
+                                                                <?php echo esc_html($item); ?>
+                                                            </li>
+                                                        <?php endforeach; ?>
 
-                                                </div>
+                                                    </ul>
+                                                <?php endif; ?>
 
                                             </div>
 
                                         </div>
 
-                                    <?php endforeach; ?>
-                                </div>
+                                    </div>
+
+                                <?php endforeach; ?>
+                            </div>
 
 
-                                <div class="mt-5 mb-5">
+                            <div class="mt-5 mb-5">
 
-                                    <?php foreach ($information_lists as $title => $items) : ?>
-
-                                        <div class="mb-5">
-
-                                            <h1 class="text-primary-emphasis mb-4">
-                                                <?php echo esc_html($title); ?>
-                                            </h1>
-
-                                            <ul class="list-group list-group-flush">
-
-                                                <?php foreach ($items as $item) : ?>
-                                                    <li class="list-group-item">
-                                                        <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
-                                                        <?php echo esc_html($item); ?>
-                                                    </li>
-                                                <?php endforeach; ?>
-
-                                            </ul>
-
-                                        </div>
-
-                                    <?php endforeach; ?>
+                                <?php foreach ($information_lists as $title => $items) : ?>
 
                                     <div class="mb-5">
 
-                                        <h2 class="text-primary-emphasis mb-5">
-                                            Jadwal Pelatihan Tersedia
-                                        </h2>
+                                        <h1 class="text-primary-emphasis mb-4">
+                                            <?php echo esc_html($title); ?>
+                                        </h1>
 
-                                        <div class="table-responsive rounded-3 overflow-hidden">
-                                            <table class="table">
-                                                <thead class="table-dark">
-                                                    <tr>
-                                                        <th class="py-3 px-3">Tanggal</th>
-                                                        <th class="py-3 px-3">Tempat</th>
-                                                        <th class="py-3 px-3">Kota</th>
-                                                    </tr>
-                                                </thead>
+                                        <ul class="list-group list-group-flush">
 
-                                                <tbody>
-                                                    <tr>
-                                                        <td>12 - 16 Agustus 2026</td>
-                                                        <td>-</td>
-                                                        <td>
-                                                            Yogyakarta
-                                                        </td>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-                                        </div>
+                                            <?php foreach ($items as $item) : ?>
+                                                <li class="list-group-item">
+                                                    <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
+                                                    <?php echo esc_html($item); ?>
+                                                </li>
+                                            <?php endforeach; ?>
+
+                                        </ul>
 
                                     </div>
 
-                                    <div class="mb-5">
-                                        <h2 class="text-primary-emphasis mb-5">
-                                            Pelatihan yang Mungkin Anda Butuhkan
-                                        </h2>
+                                <?php endforeach; ?>
 
-                                        <div class="row">
-                                        <?php 
-                                        if (!empty($recommendations)) : ?>
+                                <div class="mb-5">
 
-                                            <?php foreach ($recommendations as $item) : ?>
+                                    <h2 class="text-primary-emphasis mb-5">
+                                        Jadwal Pelatihan Tersedia
+                                    </h2>
 
-                                                <?php
-                                                $image = !empty($item['image']) ? $item['image'] : 'card.jpg';
-                                                $image_url = $theme_uri . '/assets/images/' . $image;
-                                                $slug = $item['slug'] ?? '';
-                                                ?>
+                                    <div class="table-responsive rounded-3 overflow-hidden">
+                                        <table class="table">
+                                            <thead class="table-dark">
+                                                <tr>
+                                                    <th class="py-3 px-3">Tanggal</th>
+                                                    <th class="py-3 px-3">Tempat</th>
+                                                    <th class="py-3 px-3">Kota</th>
+                                                </tr>
+                                            </thead>
 
-                                                <div class="col-md-6 col-lg-4">
+                                            <tbody>
+                                                <tr>
+                                                    <td>12 - 16 Agustus 2026</td>
+                                                    <td>-</td>
+                                                    <td>
+                                                        Yogyakarta
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
 
-                                                    <a
-                                                        href="<?php echo esc_url(home_url('/pendaftaran/' . $slug . '/')); ?>"
-                                                        class="text-decoration-none text-dark d-block h-100"
-                                                    >
+                                </div>
 
-                                                        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                                <div class="mb-5">
+                                    <h2 class="text-primary-emphasis mb-5">
+                                        Pelatihan yang Mungkin Anda Butuhkan
+                                    </h2>
 
-                                                            <div class="row g-0 h-100">
+                                    <div class="row">
+                                    <?php 
+                                    if (!empty($recommendations)) : ?>
 
-                                                                <div class="col-5 position-relative">
+                                        <?php foreach ($recommendations as $item) : ?>
 
-                                                                    <?php if (!empty($item['promo'])) : ?>
-                                                                        <span class="badge bg-primary position-absolute top-0 start-0 m-2">
-                                                                            Promo
-                                                                        </span>
-                                                                    <?php endif; ?>
+                                            <?php
+                                            $image = !empty($item['image']) ? $item['image'] : 'card.jpg';
+                                            $image_url = $theme_uri . '/assets/images/' . $image;
+                                            $slug = $item['slug'] ?? '';
+                                            ?>
 
-                                                                    <img
-                                                                        src="<?php echo esc_url($image_url); ?>"
-                                                                        alt="<?php echo esc_attr($item['title'] ?? 'Pelatihan'); ?>"
-                                                                        class="w-100 h-100 object-fit-cover"
-                                                                        style="min-height: 150px;"
-                                                                    >
+                                            <div class="col-md-6 col-lg-4">
 
-                                                                </div>
+                                                <a
+                                                    href="<?php echo esc_url(home_url('/pendaftaran/' . $slug . '/')); ?>"
+                                                    class="text-decoration-none text-dark d-block h-100"
+                                                >
 
-                                                                <div class="col-7">
+                                                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
 
-                                                                    <div class="card-body">
+                                                        <div class="row g-0 h-100">
 
-                                                                        <h5 class="card-title">
-                                                                            <?php echo esc_html($item['title'] ?? ''); ?>
-                                                                        </h5>
+                                                            <div class="col-5 position-relative">
 
-                                                                        <p class="card-text text-secondary small">
-                                                                            <?php echo esc_html($item['description'] ?? ''); ?>
-                                                                        </p>
+                                                                <?php if (!empty($item['promo'])) : ?>
+                                                                    <span class="badge bg-primary position-absolute top-0 start-0 m-2">
+                                                                        Promo
+                                                                    </span>
+                                                                <?php endif; ?>
 
-                                                                    </div>
+                                                                <img
+                                                                    src="<?php echo esc_url($image_url); ?>"
+                                                                    alt="<?php echo esc_attr($item['title'] ?? 'Pelatihan'); ?>"
+                                                                    class="w-100 h-100 object-fit-cover"
+                                                                    style="min-height: 150px;"
+                                                                >
+
+                                                            </div>
+
+                                                            <div class="col-7">
+
+                                                                <div class="card-body">
+
+                                                                    <h5 class="card-title">
+                                                                        <?php echo esc_html($item['title'] ?? ''); ?>
+                                                                    </h5>
+
+                                                                    <p class="card-text text-secondary small">
+                                                                        <?php echo esc_html($item['description'] ?? ''); ?>
+                                                                    </p>
 
                                                                 </div>
 
@@ -483,105 +480,106 @@ $information_lists = [
 
                                                         </div>
 
-                                                    </a>
+                                                    </div>
 
-                                                </div>
+                                                </a>
 
-                                            <?php endforeach; ?>
-
-                                        <?php else : ?>
-
-                                            <div class="col-12">
-                                                <p class="text-secondary">
-                                                    Belum ada data pelatihan.
-                                                </p>
                                             </div>
 
-                                        <?php endif; ?>
-                                        </div>
-                                    </div>
+                                        <?php endforeach; ?>
 
+                                    <?php else : ?>
+
+                                        <div class="col-12">
+                                            <p class="text-secondary">
+                                                Belum ada data pelatihan.
+                                            </p>
+                                        </div>
+
+                                    <?php endif; ?>
+                                    </div>
                                 </div>
 
                             </div>
 
                         </div>
-                    </div>
 
+                    </div>
                 </div>
 
-                <div class="col-lg-4" id="pendaftaran">
+            </div>
 
-                    <div class="card border rounded-4 shadow-sm">
-                        <div class="card-body p-4">
+            <div class="col-lg-4" id="pendaftaran">
 
-                            <form>
+                <div class="card border rounded-4 shadow-sm">
+                    <div class="card-body p-4">
 
-                                <?php
-                                $form_fields = [
+                        <form>
+
+                            <?php
+                            $form_fields = [
+                                [
+                                    'label' => 'Nama Lengkap',
+                                    'type' => 'text',
+                                    'placeholder' => 'Isikan nama lengkap Anda',
+                                ],
+                                [
+                                    'label' => 'Nama Perusahaan',
+                                    'type' => 'text',
+                                    'placeholder' => 'Masukkan nama perusahaan',
+                                ],
+                                [
+                                    'label' => 'Email',
+                                    'type' => 'email',
+                                    'placeholder' => 'Masukkan email Anda',
+                                ],
+                                [
+                                    'label' => 'No Hp',
+                                    'type' => 'text',
+                                    'placeholder' => 'Masukkan nomor hp Anda',
+                                ],
+                                [
+                                    'label' => 'Judul Pelatihan',
+                                    'type' => 'text',
+                                    'placeholder' => 'Masukkan judul pelatihan',
+                                ],
                                     [
-                                        'label' => 'Nama Lengkap',
-                                        'type' => 'text',
-                                        'placeholder' => 'Isikan nama lengkap Anda',
-                                    ],
-                                    [
-                                        'label' => 'Nama Perusahaan',
-                                        'type' => 'text',
-                                        'placeholder' => 'Masukkan nama perusahaan',
-                                    ],
-                                    [
-                                        'label' => 'Email',
-                                        'type' => 'email',
-                                        'placeholder' => 'Masukkan email Anda',
-                                    ],
-                                    [
-                                        'label' => 'No Hp',
-                                        'type' => 'text',
-                                        'placeholder' => 'Masukkan nomor hp Anda',
-                                    ],
-                                    [
-                                        'label' => 'Judul Pelatihan',
-                                        'type' => 'text',
-                                        'placeholder' => 'Masukkan judul pelatihan',
-                                    ],
-                                     [
-                                        'label' => 'Pesan',
-                                        'type' => 'text',
-                                        'placeholder' => 'Tulis pesan Anda',
-                                    ],
-                                ];
-                                ?>
+                                    'label' => 'Pesan',
+                                    'type' => 'text',
+                                    'placeholder' => 'Tulis pesan Anda',
+                                ],
+                            ];
+                            ?>
 
-                                <?php foreach ($form_fields as $field) : ?>
-                                    <div class="mb-3">
-                                        <label class="form-label fw-semibold">
-                                            <?php echo esc_html($field['label']); ?>
-                                            <span class="text-danger">*</span>
-                                        </label>
+                            <?php foreach ($form_fields as $field) : ?>
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">
+                                        <?php echo esc_html($field['label']); ?>
+                                        <span class="text-danger">*</span>
+                                    </label>
 
-                                        <input
-                                            type="<?php echo esc_attr($field['type']); ?>"
-                                            class="form-control rounded-4"
-                                            placeholder="<?php echo esc_attr($field['placeholder']); ?>"
-                                        >
-                                    </div>
-                                <?php endforeach; ?>
+                                    <input
+                                        type="<?php echo esc_attr($field['type']); ?>"
+                                        class="form-control rounded-4"
+                                        placeholder="<?php echo esc_attr($field['placeholder']); ?>"
+                                    >
+                                </div>
+                            <?php endforeach; ?>
 
-                                <button type="submit" class="btn btn-primary w-100 py-3 fw-semibold rounded-pill">
-                                    Kirim Pendaftaran
-                                    <i class="fa-solid fa-paper-plane ms-2"></i>
-                                </button>
+                            <button type="submit" class="btn btn-primary w-100 py-3 fw-semibold rounded-pill">
+                                Kirim Pendaftaran
+                                <i class="fa-solid fa-paper-plane ms-2"></i>
+                            </button>
 
-                            </form>
+                        </form>
 
-                        </div>
                     </div>
-
                 </div>
 
             </div>
 
         </div>
-    </section>
-</div>
+
+    </div>
+</section>
 

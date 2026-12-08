@@ -74,7 +74,7 @@ $sections = [
 
 <div class="w-100">
 
-    <div class="container card border-0 shadow-sm training-filter-card mb-5">
+    <div class="container custom-container card border-0 shadow-sm training-filter-card mb-5">
         <div class="card-body p-3 p-md-4">
 
             <div class="mb-4">
@@ -152,7 +152,7 @@ $sections = [
             data-section="<?php echo esc_attr($section['id']); ?>"
         >
 
-            <div class="container">
+            <div class="container custom-container">
 
                 <div class="mb-4">
                     <h2 class="mb-1 <?php echo $section['id'] === 'non-sertifikasi' ? 'text-black' : ''; ?>">
