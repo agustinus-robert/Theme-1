@@ -5,7 +5,43 @@ $theme_uri = get_template_directory_uri();
 $logo_url = $theme_uri . '/assets/images/logo.png';
 $logo_url_white = $theme_uri . '/assets/images/logo-white.png';
 
-if ($current_url === 'training') : ?>
+$nav_items = [
+    [
+        'label' => 'Beranda',
+        'url' => '',
+        'slug' => '',
+    ],
+    [
+        'label' => 'Tentang Kami',
+        'url' => 'about-us',
+        'slug' => 'about-us',
+    ],
+    [
+        'label' => 'Pelatihan',
+        'url' => 'training',
+        'slug' => 'training',
+    ],
+    [
+        'label' => 'Artikel',
+        'url' => 'article',
+        'slug' => 'article',
+    ],
+    [
+        'label' => 'Aktivitas',
+        'url' => 'activity',
+        'slug' => 'activity',
+    ],
+    [
+        'label' => 'Kontak',
+        'url' => 'contact',
+        'slug' => 'contact',
+    ],
+];
+
+?>
+
+<?php if ($current_url === 'training') : ?>
+
     <div class="position-relative text-white"
         style="
             background-image: url('<?php echo esc_url($theme_uri . '/assets/images/training.jpg'); ?>');
@@ -13,6 +49,7 @@ if ($current_url === 'training') : ?>
             background-position: center 30%;
             min-height: 500px;
         ">
+
         <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
 
         <div class="position-relative">
@@ -34,21 +71,14 @@ if ($current_url === 'training') : ?>
                     <div class="collapse navbar-collapse" id="mainNavbar">
 
                         <ul class="navbar-nav gap-lg-4 mb-2 mb-lg-0">
-                            <li class="nav-item">
-                                <a class="nav-link" href="<?php echo esc_url(home_url('/')); ?>">Beranda</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link active" href="<?php echo esc_url(home_url('/about-us')); ?>">Tentang Kami</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link active" href="<?php echo esc_url(home_url('/training')); ?>">Pelatihan</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link active" href="<?php echo esc_url(home_url('/article')); ?>">Artikel</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="<?php echo esc_url(home_url('/contact')); ?>">Kontak</a>
-                            </li>
+                            <?php foreach ($nav_items as $item) : ?>
+                                <li class="nav-item">
+                                    <a class="nav-link <?php echo $current_url === $item['slug'] ? 'active' : ''; ?>"
+                                        href="<?php echo esc_url(home_url('/' . $item['url'] . '/')); ?>">
+                                        <?php echo esc_html($item['label']); ?>
+                                    </a>
+                                </li>
+                            <?php endforeach; ?>
                         </ul>
 
                         <div class="d-flex align-items-center gap-3 ms-lg-auto mt-3 mt-lg-0">
@@ -57,9 +87,7 @@ if ($current_url === 'training') : ?>
                             </a>
 
                             <a href="<?php echo esc_attr('tel:' . preg_replace('/[^0-9+]/', '', $company['phone'])); ?>"
-                                class="btn btn-primary rounded-pill px-4"
-                                target="_blank"
-                                rel="noopener noreferrer">
+                                class="btn btn-primary rounded-pill px-4">
                                 Hubungi Kami
                             </a>
                         </div>
@@ -90,7 +118,7 @@ if ($current_url === 'training') : ?>
             <a class="navbar-brand" href="<?php echo esc_url(home_url('/')); ?>">
                 <img src="<?php echo esc_url($logo_url); ?>"
                     alt="<?php bloginfo('name'); ?>"
-                   style="height: 85px; width: auto; object-fit: contain;">
+                    style="height: 85px; width: auto; object-fit: contain;">
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -101,27 +129,21 @@ if ($current_url === 'training') : ?>
             <div class="collapse navbar-collapse" id="mainNavbar">
 
                 <ul class="navbar-nav gap-lg-4 mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link" href="<?php echo esc_url(home_url('/')); ?>">Beranda</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="<?php echo esc_url(home_url('/about-us')); ?>">Tentang Kami</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="<?php echo esc_url(home_url('/training')); ?>">Pelatihan</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="<?php echo esc_url(home_url('/article')); ?>">Artikel</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="<?php echo esc_url(home_url('/contact')); ?>">Kontak</a>
-                    </li>
+                    <?php foreach ($nav_items as $item) : ?>
+                        <li class="nav-item">
+                            <a class="nav-link <?php echo $current_url === $item['slug'] ? 'active' : ''; ?>"
+                                href="<?php echo esc_url(home_url('/' . $item['url'] . '/')); ?>">
+                                <?php echo esc_html($item['label']); ?>
+                            </a>
+                        </li>
+                    <?php endforeach; ?>
                 </ul>
 
                 <div class="d-flex align-items-center gap-3 ms-lg-auto mt-3 mt-lg-0">
                     <a href="#" class="text-dark fs-5">
                         <i class="fa-solid fa-magnifying-glass"></i>
                     </a>
+
                     <a href="<?php echo esc_attr('tel:' . preg_replace('/[^0-9+]/', '', $company['phone'])); ?>"
                         class="btn btn-primary rounded-pill px-4">
                         Hubungi Kami
