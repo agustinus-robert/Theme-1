@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "pelatihan-keselamatan-kerja",
+    "title": "Pelatihan Keselamatan dan Kesehatan Kerja",
+    "category": "Pelatihan K3",
+    "date": "2026-12-10",
+    "location": "Yogyakarta",
+    "image": "../images/activity-1.jpg",
+    "description": "Kegiatan pelatihan untuk meningkatkan pemahaman dan kompetensi tenaga kerja dalam menerapkan keselamatan dan kesehatan kerja.",
+    "source": "https://www.pexels.com/photo/industrial-safety-training-session-in-factory-35082108/"
+  },
+  {
+    "slug": "seminar-dan-sosialisasi-k3",
+    "title": "Seminar dan Sosialisasi Penerapan K3",
+    "category": "Seminar",
+    "date": "2026-12-15",
+    "location": "Yogyakarta",
+    "image": "../images/activity-2.jpg",
+    "description": "Kegiatan seminar dan sosialisasi mengenai pentingnya penerapan standar keselamatan dan kesehatan kerja di lingkungan perusahaan.",
+    "source": "https://www.pexels.com/photo/people-wearing-face-mask-while-attending-the-seminar-8761663/"
+  },
+  {
+    "slug": "simulasi-keselamatan-kerja",
+    "title": "Simulasi Keselamatan dan Penanggulangan Kebakaran",
+    "category": "Simulasi K3",
+    "date": "2026-12-20",
+    "location": "Yogyakarta",
+    "image": "../images/activity-3.jpg",
+    "description": "Kegiatan simulasi keselamatan kerja dan pelatihan penggunaan alat pemadam api untuk meningkatkan kesiapsiagaan tenaga kerja.",
+    "source": "https://www.pexels.com/photo/industrial-safety-training-in-action-outdoors-34206461/"
+  }
+]

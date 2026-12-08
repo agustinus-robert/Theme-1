@@ -12,6 +12,8 @@ if ($current_url === 'training') {
     get_template_part('template-parts/pages/contact');
 } elseif ($current_url === 'article') {
     get_template_part('template-parts/pages/article');
+} elseif ($current_url === 'activity') {
+    get_template_part('template-parts/pages/activity');
 } elseif (preg_match('#^article/([^/]+)$#', $current_url)) {
     get_template_part('template-parts/pages/single-article');
 } elseif (preg_match('#^registration(?:/.*)?$#', $current_url)) {
