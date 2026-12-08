@@ -433,6 +433,47 @@ Text Domain: company-theme
   line-height: 1.8;
 }
 
+.footer-certification-group {
+  width: auto;
+  flex-shrink: 0;
+}
+
+.footer-certification-group > span {
+  min-height: 24px;
+  white-space: nowrap;
+}
+
+.footer-certification-alpk {
+  width: 105px;
+  height: 45px;
+  background: #fff;
+  border-radius: 50rem;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.footer-certification-iso {
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  border-radius: 50%;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.footer-certification-iso img,
+.footer-certification-alpk img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 @media (max-width: 575.98px) {
   .site-footer .row {
     --bs-gutter-y: 2rem;

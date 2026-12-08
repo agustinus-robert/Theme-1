@@ -127,9 +127,20 @@ Yogyakarta, Daerah Istimewa Yogyakarta 55162',
         'youtube' => '#',
         'tiktok' => '#',
         'certification' => [
-            'iso-9001.jpg',
-            'iso-45001.webp'
-        ]
+            [
+                'label' => 'Terdaftar di',
+                'images' => [
+                    'alpk-indonesia.png',
+                ],
+            ],
+            [
+                'label' => 'Tersertifikasi',
+                'images' => [
+                    'iso-9001.jpg',
+                    'iso-45001.webp',
+                ],
+            ],
+        ],
     ];
 
 }
