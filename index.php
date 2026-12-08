@@ -16,7 +16,7 @@ if ($current_url === 'training') {
 
     get_template_part('template-parts/pages/contact');
     
-} elseif ($current_url === 'register') {
+} elseif (preg_match('#^registration(?:/.*)?$#', $current_url)) {
     get_template_part('template-parts/pages/register');
 
 } elseif ($current_url === '') {
