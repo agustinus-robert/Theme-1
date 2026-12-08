@@ -1,4 +1,5 @@
 <?php
+$company = $GLOBALS['company_data'];
 $current_url = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
 $theme_uri = get_template_directory_uri();
 $logo_url = $theme_uri . '/assets/images/logo.png';
@@ -54,8 +55,11 @@ if ($current_url === 'training') : ?>
                             <a href="#" class="text-white fs-5">
                                 <i class="fa-solid fa-magnifying-glass"></i>
                             </a>
-                            <a href="<?php echo esc_url(home_url('/kontak')); ?>"
-                                class="btn btn-primary rounded-pill px-4">
+
+                            <a href="<?php echo esc_attr('tel:' . preg_replace('/[^0-9+]/', '', $company['phone'])); ?>"
+                                class="btn btn-primary rounded-pill px-4"
+                                target="_blank"
+                                rel="noopener noreferrer">
                                 Hubungi Kami
                             </a>
                         </div>
@@ -118,7 +122,7 @@ if ($current_url === 'training') : ?>
                     <a href="#" class="text-dark fs-5">
                         <i class="fa-solid fa-magnifying-glass"></i>
                     </a>
-                    <a href="<?php echo esc_url(home_url('/kontak')); ?>"
+                    <a href="<?php echo esc_attr('tel:' . preg_replace('/[^0-9+]/', '', $company['phone'])); ?>"
                         class="btn btn-primary rounded-pill px-4">
                         Hubungi Kami
                     </a>
