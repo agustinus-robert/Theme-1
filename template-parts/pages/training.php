@@ -97,18 +97,18 @@ $sections = [
                     <button
                         type="button"
                         id="training-search-button"
-                        class="btn btn-primary px-4"
+                        class="btn btn-primary px-3 px-md-4"
                     >
                         Cari
                     </button>
                 </div>
             </div>
 
-            <div class="row col-md-6 g-3">
+            <div class="row g-3">
 
                 <?php foreach ($filters as $label => $options) : ?>
 
-                    <div class="col-6 col-lg-3">
+                    <div class="col-12 col-sm-6 col-lg-3">
 
                         <label class="form-label small fw-semibold mb-2">
                             <?php echo esc_html($label); ?>
@@ -156,12 +156,12 @@ $sections = [
             <div class="container custom-container">
 
                 <div class="mb-4">
-                    <h2 class="mb-1 <?php echo $section['id'] === 'non-sertifikasi' ? 'text-black' : ''; ?>">
+                    <h2 class="mb-1 fs-3 fs-md-2 <?php echo $section['id'] === 'non-sertifikasi' ? 'text-black' : ''; ?>">
                         <?php echo esc_html($section['title']); ?>
                     </h2>
                 </div>
 
-                <div class="row g-4 training-list">
+                <div class="row g-3 g-md-4 training-list">
 
                     <?php foreach ($section['items'] as $item) : ?>
 
@@ -179,7 +179,7 @@ $sections = [
                         ?>
 
                         <div
-                            class="col-md-6 col-lg-4 training-card"
+                            class="col-12 col-lg-6 training-card"
                             data-title="<?php echo esc_attr($item['title'] ?? ''); ?>"
                             data-description="<?php echo esc_attr($item['description'] ?? ''); ?>"
                             data-category="<?php echo esc_attr($category); ?>"
@@ -197,11 +197,11 @@ $sections = [
 
                                     <div class="row g-0 h-100">
 
-                                        <div class="col-5 position-relative">
+                                        <div class="col-5 col-sm-4 position-relative">
 
                                             <img
                                                 src="<?php echo esc_url($image_url); ?>"
-                                                class="w-100 h-80 training-card-image"
+                                                class="w-100 h-100 object-fit-cover"
                                                 alt="<?php echo esc_attr($item['title'] ?? ''); ?>"
                                             >
 
@@ -215,11 +215,11 @@ $sections = [
 
                                         </div>
 
-                                        <div class="col-7">
+                                        <div class="col-7 col-sm-8">
 
-                                            <div class="card-body p-2 p-lg-3">
+                                            <div class="card-body p-2 p-md-3">
 
-                                                <h6 class="fw-bold small mb-2">
+                                                <h6 class="fw-bold mb-2 fs-6">
                                                     <?php echo esc_html($item['title'] ?? ''); ?>
                                                 </h6>
 
@@ -244,7 +244,7 @@ $sections = [
                 </div>
 
                 <nav class="training-pagination mt-4">
-                    <ul class="pagination justify-content-center mb-0"></ul>
+                    <ul class="pagination justify-content-center flex-wrap mb-0"></ul>
                 </nav>
 
             </div>
