@@ -88,6 +88,116 @@ Text Domain: company-theme
   border-radius: 14px;
 }
 
+#informasi .custom-tabs {
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+#informasi .custom-tabs .nav-item {
+  flex-shrink: 0;
+}
+
+#informasi .tab-content {
+  min-width: 0;
+}
+
+#informasi h2,
+#informasi h4,
+#informasi h5 {
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
+
+#informasi p,
+#informasi li {
+  overflow-wrap: break-word;
+}
+
+#informasi .accordion-button {
+  font-size: 0.95rem;
+}
+
+#informasi .table {
+  min-width: 450px;
+}
+
+#informasi #pendaftaran {
+  scroll-margin-top: 20px;
+}
+
+@media (max-width: 991.98px) {
+  #informasi #pendaftaran {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  #informasi .tab-content {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  #informasi .accordion-button {
+    padding: 0.85rem;
+    font-size: 0.875rem;
+  }
+
+  #informasi .accordion-body {
+    padding: 0.85rem;
+    font-size: 0.875rem;
+  }
+
+  #informasi .list-group-item {
+    padding: 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  #informasi .card-title {
+    font-size: 0.875rem;
+    line-height: 1.3;
+  }
+
+  #informasi .card-text {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 575.98px) {
+  #informasi {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+
+  #informasi .custom-tabs .nav-link {
+    font-size: 0.85rem;
+  }
+
+  #informasi .accordion-button {
+    font-size: 0.85rem;
+  }
+
+  #informasi .table {
+    font-size: 0.85rem;
+  }
+
+  #informasi #pendaftaran .card-body {
+    padding: 1rem !important;
+  }
+}
+
+#informasi .table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+#informasi .table-responsive table {
+  min-width: 500px;
+  white-space: nowrap;
+}
+
 .training-filter-card .form-control,
 .training-filter-card .form-select {
   min-height: 42px;

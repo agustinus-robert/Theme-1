@@ -73,33 +73,36 @@ $information_lists = [
 ?>
 
 <div class="container custom-container">
+    <section id="banner" class="bg-body-tertiary py-4 py-md-5 px-3 px-md-4 rounded-3">
+        <div class="row align-items-center g-4 g-lg-5">
 
-    <section class="bg-body-tertiary py-5">
-        <div class="row align-items-center g-5">
+            <div class="col-12 col-lg-8">
 
-            <div class="col-lg-8">
-
-                <h1 class="display-4 fw-bold text-primary-emphasis mb-4">
+                <h1 class="fw-bold text-primary-emphasis mb-3 mb-md-4"
+                    style="font-size: clamp(1.6rem, 4vw, 3.5rem); line-height: 1.2;">
                     Pembinaan dan Sertifikasi Tenaga Kerja
                     Bangunan Tinggi (TKBT) Tingkat 2 by
                     KEMNAKER RI
                 </h1>
 
-                <p class="lead bg-primary-subtle text-primary-emphasis border-start border-primary border-4 p-3 rounded-3 mb-4">
-                    <i class="fa-regular fa-circle-check"></i>
+                <p class="bg-primary-subtle text-primary-emphasis border-start border-primary border-4 p-2 p-md-3 rounded-3 mb-3 mb-md-4"
+                    style="font-size: clamp(0.85rem, 1.5vw, 1.1rem);">
+                    <i class="fa-regular fa-circle-check me-1"></i>
                     Termasuk Sertifikat Kompetensi KEMNAKER RI (Lulus Ujian Evaluasi)
                 </p>
 
-                <div class="d-flex flex-wrap gap-3 mb-4">
-                    <a href="#pendaftaran" class="btn btn-primary btn-lg rounded-pill px-4">
+                <div class="d-flex flex-wrap gap-2 gap-md-3 mb-3 mb-md-4">
+                    <a href="#pendaftaran"
+                        class="btn btn-primary rounded-pill px-3 px-md-4 py-2"
+                        style="font-size: clamp(0.85rem, 1.5vw, 1rem);">
                         Daftar Pelatihan Sekarang
                     </a>
                 </div>
 
             </div>
 
-            <div class="col-lg-4">
-                <div class="bg-white text-center">
+            <div class="col-12 col-lg-4">
+                <div class="bg-white text-center rounded-3 overflow-hidden">
 
                     <?php
                     $banner_id = get_theme_mod('company_banner_image');
@@ -107,14 +110,14 @@ $information_lists = [
                     if ($banner_id) {
                         echo wp_get_attachment_image($banner_id, 'full', false, [
                             'alt' => 'Banner Homepage',
-                            'class' => 'img-fluid rounded-3',
+                            'class' => 'img-fluid w-100 rounded-3',
                         ]);
                     } else {
                     ?>
                         <img
                             src="<?php echo esc_url($theme_uri . '/assets/images/home-right.jpg'); ?>"
                             alt="Banner Homepage"
-                            class="img-fluid rounded-3"
+                            class="img-fluid w-100 rounded-3"
                         >
                     <?php } ?>
 
@@ -125,50 +128,52 @@ $information_lists = [
     </section>
 </div>
 
-<section class="banner-gray-custom">
-        <div class="container custom-container row text-center mt-5 g-3">
-        <?php
-        $statistics = [
-            [
-                'icon' => 'fa-calendar',
-                'title' => '2 - 4 September 2026',
-            ],
-            [
-                'icon' => 'fa-book',
-                'title' => 'Tatap Muka (offline)',
-            ],
-            [
-                'icon' => 'fa-location-dot',
-                'title' => 'Yogyakarta',
-            ],
-        ];
-        ?>
+<section id="schedule" class="banner-gray-custom">
+    <div class="container custom-container mt-5">
+        <div class="row text-center g-3">
+            <?php
+            $statistics = [
+                [
+                    'icon' => 'fa-calendar',
+                    'title' => '2 - 4 September 2026',
+                ],
+                [
+                    'icon' => 'fa-book',
+                    'title' => 'Tatap Muka (offline)',
+                ],
+                [
+                    'icon' => 'fa-location-dot',
+                    'title' => 'Yogyakarta',
+                ],
+            ];
+            ?>
 
-        <?php foreach ($statistics as $statistic) : ?>
-            <div class="col-2">
-                <div class="p-3 h-100">
-                    <i class="fa-solid <?php echo esc_attr($statistic['icon']); ?> fa-2x text-gray-custom mb-3"></i>
-                    <div class="fw-semibold small">
-                        <?php echo esc_html($statistic['title']); ?>
+            <?php foreach ($statistics as $statistic) : ?>
+                <div class="col-6 col-md-2">
+                    <div class="p-3 h-100">
+                        <i class="fa-solid <?php echo esc_attr($statistic['icon']); ?> fa-2x text-gray-custom mb-3"></i>
+                        <div class="fw-semibold small">
+                            <?php echo esc_html($statistic['title']); ?>
+                        </div>
                     </div>
                 </div>
-            </div>
-        <?php endforeach; ?>
-
+            <?php endforeach; ?>
+        </div>
     </div>
 </section>
 
-<section class="bg-white py-5" id="informasi">
+
+<section class="bg-white py-4 py-md-5" id="informasi">
     <div class="container custom-container">
 
-        <div class="row">
+        <div class="row g-4">
 
-            <div class="col-lg-8">
+            <div class="col-12 col-lg-8">
 
-                <ul class="nav nav-tabs custom-tabs mb-4" id="myTab" role="tablist">
-                    <li class="nav-item" role="presentation">
+                <ul class="nav nav-tabs custom-tabs mb-4 flex-nowrap overflow-x-auto" id="myTab" role="tablist">
+                    <li class="nav-item flex-shrink-0" role="presentation">
                         <button
-                            class="nav-link active fw-semibold px-4 py-3"
+                            class="nav-link active fw-semibold px-3 px-md-4 py-2 py-md-3 text-nowrap"
                             id="pelatihan-tab"
                             data-bs-toggle="tab"
                             data-bs-target="#pelatihan"
@@ -181,10 +186,10 @@ $information_lists = [
                         </button>
                     </li>
 
-                    <li class="nav-item" role="presentation">
+                    <li class="nav-item flex-shrink-0" role="presentation">
                         <button
-                            class="nav-link fw-semibold px-4 py-3"
-                            id="#pelatihan-tab"
+                            class="nav-link fw-semibold px-3 px-md-4 py-2 py-md-3 text-nowrap"
+                            id="kurikulum-tab"
                             data-bs-toggle="tab"
                             data-bs-target="#pelatihan"
                             type="button"
@@ -196,10 +201,10 @@ $information_lists = [
                         </button>
                     </li>
 
-                    <li class="nav-item" role="presentation">
+                    <li class="nav-item flex-shrink-0" role="presentation">
                         <button
-                            class="nav-link fw-semibold px-4 py-3"
-                            id="#pelatihan-tab"
+                            class="nav-link fw-semibold px-3 px-md-4 py-2 py-md-3 text-nowrap"
+                            id="persyaratan-tab"
                             data-bs-toggle="tab"
                             data-bs-target="#pelatihan"
                             type="button"
@@ -211,10 +216,10 @@ $information_lists = [
                         </button>
                     </li>
 
-                    <li class="nav-item" role="presentation">
+                    <li class="nav-item flex-shrink-0" role="presentation">
                         <button
-                            class="nav-link fw-semibold px-4 py-3"
-                            id="#pelatihan-tab"
+                            class="nav-link fw-semibold px-3 px-md-4 py-2 py-md-3 text-nowrap"
+                            id="fasilitas-tab"
                             data-bs-toggle="tab"
                             data-bs-target="#pelatihan"
                             type="button"
@@ -226,10 +231,10 @@ $information_lists = [
                         </button>
                     </li>
 
-                    <li class="nav-item" role="presentation">
+                    <li class="nav-item flex-shrink-0" role="presentation">
                         <button
-                            class="nav-link fw-semibold px-4 py-3"
-                            id="#pelatihan-tab"
+                            class="nav-link fw-semibold px-3 px-md-4 py-2 py-md-3 text-nowrap"
+                            id="training-method-tab"
                             data-bs-toggle="tab"
                             data-bs-target="#pelatihan"
                             type="button"
@@ -241,10 +246,10 @@ $information_lists = [
                         </button>
                     </li>
 
-                        <li class="nav-item" role="presentation">
+                    <li class="nav-item flex-shrink-0" role="presentation">
                         <button
-                            class="nav-link fw-semibold px-4 py-3"
-                            id="#pelatihan-tab"
+                            class="nav-link fw-semibold px-3 px-md-4 py-2 py-md-3 text-nowrap"
+                            id="jadwal-tab"
                             data-bs-toggle="tab"
                             data-bs-target="#pelatihan"
                             type="button"
@@ -255,11 +260,9 @@ $information_lists = [
                             Jadwal
                         </button>
                     </li>
-
-                    
                 </ul>
 
-                <div class="tab-content p-3 p-md-4" id="myTabContent">
+                <div class="tab-content p-2 p-md-3 p-lg-4" id="myTabContent">
 
                     <div
                         class="tab-pane fade show active"
@@ -269,9 +272,9 @@ $information_lists = [
                         tabindex="0"
                     >
 
-                        <div class="mb-5">
+                        <div class="mb-4 mb-md-5">
 
-                            <h4 class="text-primary-emphasis mb-3">
+                            <h4 class="fs-4 fs-md-3 text-primary-emphasis mb-3">
                                 Tentang Pelatihan
                             </h4>
 
@@ -282,10 +285,10 @@ $information_lists = [
                                 Contohnya termasuk bekerja pada atap dan di atas tangki, lubang dan struktur. Bahkan mengubah lampu
                                 langit-langit di kantor melibatkan bekerja di ketinggian. Pelatihan kesadaran "Bekerja di ketinggian" dirancang
                                 untuk menyediakan personil dengan kemampuan untuk mengenali potensi cedera serius saat bekerja di ketinggian dan menentukan
-                                metode yang aman yang tersedia untuk meminimalkan resiko. Mengurangi kecelakaan di tempat kerja adalah praktik 
+                                metode yang aman yang tersedia untuk meminimalkan resiko. Mengurangi kecelakaan di tempat kerja adalah praktik
                                 manejemen yang baik. Bukan hanya tidak membuat tenaga kerja Anda bahagia, tetapi Anda akan menghemat uang
-                                melalui meningkatkan output dan mengurangi resiko denda dan klaim kompensasi. Aktivitas kerja banyak 
-                                yang melibatkan bekerja di ketinggian. Pelatihan ini dirancang untuk membekali pekerja dengan pengaturan dan 
+                                melalui meningkatkan output dan mengurangi resiko denda dan klaim kompensasi. Aktivitas kerja banyak
+                                yang melibatkan bekerja di ketinggian. Pelatihan ini dirancang untuk membekali pekerja dengan pengaturan dan
                                 keterampilan untuk bekerja dengan aman dalam setiap situasi ketinggian.
                             </p>
 
@@ -300,9 +303,9 @@ $information_lists = [
 
                         <div class="mb-4">
 
-                            <h1 class="text-primary-emphasis mb-3">
+                            <h2 class="fs-3 fs-md-2 text-primary-emphasis mb-3">
                                 Modul yang Dipelajari
-                            </h1>
+                            </h2>
 
                             <div class="accordion" id="accordionExample">
 
@@ -334,7 +337,7 @@ $information_lists = [
 
                                                 <?php if ($module['description']) : ?>
                                                     <p>
-                                                        <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
+                                                        <i class="fa-regular fa-circle-check text-black-custom me-2 me-md-3"></i>
                                                         <?php echo esc_html($module['description']); ?>
                                                     </p>
                                                 <?php endif; ?>
@@ -344,7 +347,7 @@ $information_lists = [
 
                                                         <?php foreach ($module['items'] as $item) : ?>
                                                             <li class="list-group-item">
-                                                                <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
+                                                                <i class="fa-regular fa-circle-check text-black-custom me-2 me-md-3"></i>
                                                                 <?php echo esc_html($item); ?>
                                                             </li>
                                                         <?php endforeach; ?>
@@ -359,24 +362,24 @@ $information_lists = [
                                     </div>
 
                                 <?php endforeach; ?>
+
                             </div>
 
-
-                            <div class="mt-5 mb-5">
+                            <div class="mt-4 mt-md-5 mb-4 mb-md-5">
 
                                 <?php foreach ($information_lists as $title => $items) : ?>
 
-                                    <div class="mb-5">
+                                    <div class="mb-4 mb-md-5">
 
-                                        <h1 class="text-primary-emphasis mb-4">
+                                        <h2 class="fs-3 fs-md-2 text-primary-emphasis mb-3 mb-md-4">
                                             <?php echo esc_html($title); ?>
-                                        </h1>
+                                        </h2>
 
                                         <ul class="list-group list-group-flush">
 
                                             <?php foreach ($items as $item) : ?>
                                                 <li class="list-group-item">
-                                                    <i class="fa-regular fa-circle-check text-black-custom me-3"></i>
+                                                    <i class="fa-regular fa-circle-check text-black-custom me-2 me-md-3"></i>
                                                     <?php echo esc_html($item); ?>
                                                 </li>
                                             <?php endforeach; ?>
@@ -387,14 +390,14 @@ $information_lists = [
 
                                 <?php endforeach; ?>
 
-                                <div class="mb-5">
+                                <div class="mb-4 mb-md-5">
 
-                                    <h2 class="text-primary-emphasis mb-5">
+                                    <h2 class="fs-4 fs-md-3 text-primary-emphasis mb-3 mb-md-4">
                                         Jadwal Pelatihan Tersedia
                                     </h2>
 
-                                    <div class="table-responsive rounded-3 overflow-hidden">
-                                        <table class="table">
+                                   <div class="table-responsive rounded-3">
+                                        <table class="table mb-0">
                                             <thead class="table-dark">
                                                 <tr>
                                                     <th class="py-3 px-3">Tanggal</th>
@@ -407,9 +410,7 @@ $information_lists = [
                                                 <tr>
                                                     <td>12 - 16 Agustus 2026</td>
                                                     <td>-</td>
-                                                    <td>
-                                                        Yogyakarta
-                                                    </td>
+                                                    <td>Yogyakarta</td>
                                                 </tr>
                                             </tbody>
                                         </table>
@@ -417,62 +418,65 @@ $information_lists = [
 
                                 </div>
 
-                                <div class="mb-5">
-                                    <h2 class="text-primary-emphasis mb-5">
+                                <div class="mb-4 mb-md-5">
+
+                                    <h2 class="fs-4 fs-md-3 text-primary-emphasis mb-3 mb-md-4">
                                         Pelatihan yang Mungkin Anda Butuhkan
                                     </h2>
 
-                                    <div class="row">
-                                    <?php 
-                                    if (!empty($recommendations)) : ?>
+                                    <div class="row g-3">
 
-                                        <?php foreach ($recommendations as $item) : ?>
+                                        <?php if (!empty($recommendations)) : ?>
 
-                                            <?php
-                                            $image = !empty($item['image']) ? $item['image'] : 'card.jpg';
-                                            $image_url = $theme_uri . '/assets/images/' . $image;
-                                            $slug = $item['slug'] ?? '';
-                                            ?>
+                                            <?php foreach ($recommendations as $item) : ?>
 
-                                            <div class="col-md-6 col-lg-4">
+                                                <?php
+                                                $image = !empty($item['image']) ? $item['image'] : 'card.jpg';
+                                                $image_url = $theme_uri . '/assets/images/' . $image;
+                                                $slug = $item['slug'] ?? '';
+                                                ?>
 
-                                                <a
-                                                    href="<?php echo esc_url(home_url('/registration/' . $slug . '/')); ?>"
-                                                    class="text-decoration-none text-dark d-block h-100"
-                                                >
+                                                <div class="col-12 col-sm-6 col-lg-4">
 
-                                                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                                                    <a
+                                                        href="<?php echo esc_url(home_url('/registration/' . $slug . '/')); ?>"
+                                                        class="text-decoration-none text-dark d-block h-100"
+                                                    >
 
-                                                        <div class="row g-0 h-100">
+                                                        <div class="card h-100 border-0 shadow-sm overflow-hidden">
 
-                                                            <div class="col-5 position-relative">
+                                                            <div class="row g-0 h-100">
 
-                                                                <?php if (!empty($item['promo'])) : ?>
-                                                                    <span class="badge bg-primary position-absolute top-0 start-0 m-2">
-                                                                        Promo
-                                                                    </span>
-                                                                <?php endif; ?>
+                                                                <div class="col-5 position-relative">
 
-                                                                <img
-                                                                    src="<?php echo esc_url($image_url); ?>"
-                                                                    alt="<?php echo esc_attr($item['title'] ?? 'Pelatihan'); ?>"
-                                                                    class="w-100 h-100 object-fit-cover"
-                                                                    style="min-height: 150px;"
-                                                                >
+                                                                    <?php if (!empty($item['promo'])) : ?>
+                                                                        <span class="badge bg-primary position-absolute top-0 start-0 m-2">
+                                                                            Promo
+                                                                        </span>
+                                                                    <?php endif; ?>
 
-                                                            </div>
+                                                                    <img
+                                                                        src="<?php echo esc_url($image_url); ?>"
+                                                                        alt="<?php echo esc_attr($item['title'] ?? 'Pelatihan'); ?>"
+                                                                        class="w-100 h-100 object-fit-cover"
+                                                                        style="min-height: 150px;"
+                                                                    >
 
-                                                            <div class="col-7">
+                                                                </div>
 
-                                                                <div class="card-body">
+                                                                <div class="col-7">
 
-                                                                    <h5 class="card-title">
-                                                                        <?php echo esc_html($item['title'] ?? ''); ?>
-                                                                    </h5>
+                                                                    <div class="card-body p-2 p-md-3">
 
-                                                                    <p class="card-text text-secondary small">
-                                                                        <?php echo esc_html($item['description'] ?? ''); ?>
-                                                                    </p>
+                                                                        <h5 class="card-title fs-6">
+                                                                            <?php echo esc_html($item['title'] ?? ''); ?>
+                                                                        </h5>
+
+                                                                        <p class="card-text text-secondary small mb-0">
+                                                                            <?php echo esc_html($item['description'] ?? ''); ?>
+                                                                        </p>
+
+                                                                    </div>
 
                                                                 </div>
 
@@ -480,24 +484,24 @@ $information_lists = [
 
                                                         </div>
 
-                                                    </div>
+                                                    </a>
 
-                                                </a>
+                                                </div>
 
+                                            <?php endforeach; ?>
+
+                                        <?php else : ?>
+
+                                            <div class="col-12">
+                                                <p class="text-secondary">
+                                                    Belum ada data pelatihan.
+                                                </p>
                                             </div>
 
-                                        <?php endforeach; ?>
+                                        <?php endif; ?>
 
-                                    <?php else : ?>
-
-                                        <div class="col-12">
-                                            <p class="text-secondary">
-                                                Belum ada data pelatihan.
-                                            </p>
-                                        </div>
-
-                                    <?php endif; ?>
                                     </div>
+
                                 </div>
 
                             </div>
@@ -505,13 +509,17 @@ $information_lists = [
                         </div>
 
                     </div>
+
                 </div>
 
             </div>
 
-            <div class="col-lg-4" id="pendaftaran">
+            <div class="col-12 col-lg-4" id="pendaftaran">
+
                 <div class="card border rounded-4 shadow-sm">
-                    <div class="card-body p-4">
+
+                    <div class="card-body p-3 p-md-4">
+
                         <form id="homeRegistrationForm" method="POST" action="">
 
                             <?php
@@ -556,7 +564,9 @@ $information_lists = [
                             ?>
 
                             <?php foreach ($form_fields as $field) : ?>
+
                                 <div class="mb-3">
+
                                     <label class="form-label fw-semibold">
                                         <?php echo esc_html($field['label']); ?>
                                         <span class="text-danger">*</span>
@@ -569,10 +579,12 @@ $information_lists = [
                                         placeholder="<?php echo esc_attr($field['placeholder']); ?>"
                                         required
                                     >
+
                                 </div>
+
                             <?php endforeach; ?>
 
-                            <button type="submit" class="btn btn-primary w-100 py-3 fw-semibold rounded-pill">
+                            <button type="submit" class="btn btn-primary w-100 py-2 py-md-3 fw-semibold rounded-pill">
                                 Kirim Pendaftaran
                                 <i class="fa-solid fa-paper-plane ms-2"></i>
                             </button>
@@ -580,11 +592,14 @@ $information_lists = [
                         </form>
 
                     </div>
+
                 </div>
+
             </div>
 
         </div>
 
     </div>
 </section>
+
 
